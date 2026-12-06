@@ -1,0 +1,11 @@
+﻿streamlit
+pandas
+datasets
+numpy
+scikit-learn
+torch
+transformers
+sentence-transformers
+openai
+python-dotenv
+ipykernel

@@ -74,7 +74,7 @@ with tab1:
         value=st.session_state.get("sample_text", ""),
         height=150,
         placeholder="Example: Men have an innate, evolutionary drive to lead companies, driven entirely by testosterone levels..."
-    )
+    ) or ""
 
     # Display the ground-truth label when the text comes from a sampled corpus row
     if "sample_gold" in st.session_state and user_input == st.session_state.get("sample_text"):
@@ -129,7 +129,7 @@ with tab1:
                         messages=[{"role": "user", "content": prompt}],
                         temperature=0.0
                     )
-                    result = response.choices[0].message.content.strip()
+                    result = (response.choices[0].message.content or "").strip()
 
                     # 2. Run the local classical ML baseline (TF-IDF + Logistic Regression) for comparison
                     ml_single_pred = ml_model.predict([user_input])[0]
@@ -304,7 +304,7 @@ with tab4:
         height=120,
         placeholder="Example: Genes and evolutionary history shape human social hierarchy...",
         key="tab4_query_input",
-    )
+    ) or ""
 
     top_k = st.slider(
         "Number of similar passages to retrieve (Top-K):",
@@ -356,7 +356,7 @@ with tab4:
 
         if st.button("⚡ Classify Using Retrieved Examples (Dynamic Few-shot)", key="btn_dynamic_fewshot"):
             with st.spinner("Running dynamic few-shot classification with gpt-4o-mini..."):
-                from llm_evaluator import classify_with_dynamic_few_shot
+                from archive.legacy_3class.llm_evaluator import classify_with_dynamic_few_shot
 
                 dyn_pred, dyn_prompt = classify_with_dynamic_few_shot(
                     client=client,

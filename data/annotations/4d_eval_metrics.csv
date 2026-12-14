@@ -1,0 +1,26 @@
+Model,Dimension,Gold_Pos,Pred_Pos,Precision,Recall,F1
+TF-IDF + MultinomialNB (GroupCV),determinism,6,0,0.0,0.0,0.0
+TF-IDF + MultinomialNB (GroupCV),specific_aetiology,7,0,0.0,0.0,0.0
+TF-IDF + MultinomialNB (GroupCV),naturalness,0,0,0.0,0.0,0.0
+TF-IDF + MultinomialNB (GroupCV),homogeneity,4,0,0.0,0.0,0.0
+TF-IDF + MultinomialNB (GroupCV),MACRO_4D,17,0,0.0,0.0,0.0
+TF-IDF + RandomForest (GroupCV),determinism,6,0,0.0,0.0,0.0
+TF-IDF + RandomForest (GroupCV),specific_aetiology,7,0,0.0,0.0,0.0
+TF-IDF + RandomForest (GroupCV),naturalness,0,0,0.0,0.0,0.0
+TF-IDF + RandomForest (GroupCV),homogeneity,4,0,0.0,0.0,0.0
+TF-IDF + RandomForest (GroupCV),MACRO_4D,17,0,0.0,0.0,0.0
+TF-IDF + LogReg (GroupCV),determinism,6,0,0.0,0.0,0.0
+TF-IDF + LogReg (GroupCV),specific_aetiology,7,1,0.0,0.0,0.0
+TF-IDF + LogReg (GroupCV),naturalness,0,0,0.0,0.0,0.0
+TF-IDF + LogReg (GroupCV),homogeneity,4,0,0.0,0.0,0.0
+TF-IDF + LogReg (GroupCV),MACRO_4D,17,1,0.0,0.0,0.0
+gpt-4o-mini Zero-Shot,determinism,6,4,0.5,0.333,0.4
+gpt-4o-mini Zero-Shot,specific_aetiology,7,9,0.556,0.714,0.625
+gpt-4o-mini Zero-Shot,naturalness,0,1,0.0,0.0,0.0
+gpt-4o-mini Zero-Shot,homogeneity,4,0,0.0,0.0,0.0
+gpt-4o-mini Zero-Shot,MACRO_4D,17,14,0.264,0.262,0.256
+gpt-4o-mini Dynamic Few-Shot (k=3),determinism,6,9,0.444,0.667,0.533
+gpt-4o-mini Dynamic Few-Shot (k=3),specific_aetiology,7,9,0.444,0.571,0.5
+gpt-4o-mini Dynamic Few-Shot (k=3),naturalness,0,1,0.0,0.0,0.0
+gpt-4o-mini Dynamic Few-Shot (k=3),homogeneity,4,1,1.0,0.25,0.4
+gpt-4o-mini Dynamic Few-Shot (k=3),MACRO_4D,17,20,0.472,0.372,0.358

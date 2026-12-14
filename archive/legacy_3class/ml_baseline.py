@@ -54,7 +54,7 @@ def train_and_evaluate_baseline(df: pd.DataFrame, test_size: float = 0.3, random
     return clf_pipeline, acc, report_df, cm_df, test_results_df
 
 if __name__ == "__main__":
-    from data_loader import load_corpus_as_hf_dataset
+    from archive.legacy_3class.data_loader import load_corpus_as_hf_dataset
     df, _ = load_corpus_as_hf_dataset()
     _, acc, report_df, cm_df, _ = train_and_evaluate_baseline(df)
     print(f"Baseline Accuracy: {acc:.2%}")

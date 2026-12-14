@@ -1,0 +1,900 @@
+[01] (epmc_42724004_s01 | academic_abstract)
+We derived weights for genetic variants associated with wearable-derived sleep duration using the LDpred2-auto method in 77,770 white British participants from the UK Biobank, following the generation of new genome-wide association summary statistics.
+
+[02] (epmc_42724004_s02 | academic_abstract)
+We then used these weights to generate polygenic scores (PGSs) for the remaining 264,746 white British participants for the association analysis, independent of the sample used to develop PGS weights.
+
+[03] (epmc_42724004_s03 | academic_abstract)
+We assessed the association of fifths between genetically predicted sleep duration and the risk of Alzheimer's disease (1,451 cases/264,746 individuals over a median 12.5 years of follow-up).
+
+[04] (epmc_41833578_s00 | academic_abstract)
+Background Cerebral palsy (CP) is a complex neurodevelopmental disorder with both environmental and genetic contributors.
+
+[05] (epmc_41833578_s01 | academic_abstract)
+Rare genetic variants explain a substantial proportion of CP, but the contribution of common variants remains unclear.
+
+[06] (epmc_41833578_s02 | academic_abstract)
+We evaluated whether polygenic scores for CP and related traits explain the aetiology of CP.
+
+[07] (epmc_43114315_s01 | academic_abstract)
+While rare neurodevelopmental copy number variants (ND-CNVs) are enriched in this population and associated with poorer outcomes, these variants are present in only a small proportion of children born with cleft.
+
+[08] (epmc_43114315_s02 | academic_abstract)
+Whether shared common genetic variation contributes to neurodevelopmental comorbidities in CL/P remains unknown.
+
+[09] (epmc_43114315_s04 | academic_abstract)
+We tested for shared genetic architecture using linkage disequilibrium score regression, examined associations between polygenic risk scores for eight cognitive, neurodevelopmental, and psychiatric traits and developmental and behavioural outcomes within the cleft population, compared polygenic risk scores between cases and controls, compared polygenic burden between ND-CNV carriers and non-carriers, and employed two-sample Mendelian randomization to test whether genetic liability to cleft causally influences neurodevelopmental outcomes.
+
+[10] (epmc_41737354_s00 | academic_abstract)
+Background Polygenic scores (PGS) for mood disorders provide population-level measures of genetic liability, allowing examination of how common mental health-related traits associate with socio-economic outcomes.
+
+[11] (epmc_41737354_s02 | academic_abstract)
+Methods We studied genetic and socio-economic registry data alongside repeated cross-sectional surveys from six Finnish cohorts (1992-2017; N = 20,121; ages 25-64), representative of various regions.
+
+[12] (epmc_41737354_s10 | academic_abstract)
+Conclusions The genetic predispositions for depression and BD exhibit distinct and sometimes opposing relationships with economic outcomes, mediated by education.
+
+[13] (epmc_42205410_s02 | academic_abstract)
+Patients and methods Genetic variants (single nucleotide polymorphisms) were employed as tools, primarily employing the inverse-variance weighted method, supplemented by four other sensi-tivity methods.
+
+[14] (epmc_42277436_s00 | academic_abstract)
+Background Differences in disease risk are linked to inherited genetic variation and social circumstances, but how these factors jointly relate to multiple diseases is not fully understood.
+
+[15] (epmc_42277436_s01 | academic_abstract)
+This study investigates the independent and combined associations of genetic predisposition and socioeconomic status with common diseases.
+
+[16] (epmc_42277436_s03 | academic_abstract)
+Genetic predisposition was measured using polygenic scores for 19 common diseases.
+
+[17] (epmc_PPR1369978_s02 | academic_abstract)
+However, the underlying genetic architecture of wisdom remains unexplored.
+
+[18] (epmc_PPR1369978_s04 | academic_abstract)
+We identified one genome-wide significant locus (rs2325631, p =1.41E-08) near MANEA on chromosome 6.
+
+[19] (epmc_PPR1369978_s05 | academic_abstract)
+Wisdom was heritable ( h 2 SNP =0.03±4.50E-03) and genetically correlated with numerous traits, including greater subjective well-being, openness, and risk tolerance, and lower neuroticism and loneliness.
+
+[20] (epmc_42090255_s01 | academic_abstract)
+However, these studies are vulnerable to confounding when shared genetic variation influences both the putative risk factor and outcome.
+
+[21] (epmc_42090255_s02 | academic_abstract)
+Researchers have often controlled for this type of genetic confounding using polygenic scores, but these scores are noisy and biased estimators of a trait's genetic component.
+
+[22] (epmc_42090255_s03 | academic_abstract)
+While some newer methods offer significant improvements over polygenic scores, they still rely on genome-wide association studies (GWAS) summary statistics, which may be untenable for certain datasets.
+
+[23] (epmc_42496781_s01 | academic_abstract)
+We analyzed data from twins and siblings in the Adolescent Brain Cognitive Development (ABCD) Study ® to examine the relationship between ADHD symptoms and school grades using genetically informed models.
+
+[24] (epmc_42496781_s04 | academic_abstract)
+We applied Direction of Causation (DoC) and Mendelian randomization extensions (MR-DoC and MR-DoC2) incorporating polygenic risk scores for ADHD and educational attainment.
+
+[25] (epmc_42272362_s01 | academic_abstract)
+Methods Here, we report the first sex-specific meta-analysis of genome-wide association studies (GWAS) of anxiety, leveraging two of the largest biobank datasets, UK Biobank and All of Us, comprising 85,042 female cases with 196,789 controls and 36,732 male cases with 136,924 controls.
+
+[26] (epmc_42272362_s02 | academic_abstract)
+Functional annotation, sex-specific polygenic scores (PGS), and genetic correlations were performed to assess genetic differences and functional implications.
+
+[27] (epmc_42272362_s04 | academic_abstract)
+Although the genetic correlation between sexes was high, it was significantly different from one, indicating partially distinct genetic architectures.
+
+[28] (epmc_40557710_s01 | academic_abstract)
+However, it remains unclear whether a genetic predisposition to cognitive reserve influences clinical heterogeneity in the prognosis of Parkinson's disease (PD).
+
+[29] (epmc_40557710_s02 | academic_abstract)
+Objectives The aim is to evaluate the utility of polygenic scores (PGSs) for cognitive reserve proxies, including intelligence (INT), educational attainment (EA), and occupational attainment (OA), in predicting the clinical progression of PD.
+
+[30] (epmc_40557710_s03 | academic_abstract)
+Methods Genetic and clinical data for progression of PD (progression to Hoehn and Yahr stage ≥3, progression to a Montreal Cognitive Assessment score ≤24, and occurrence of psychosis) were obtained from the Accelerating Medicine Partnership Parkinson's Disease database.
+
+[31] (epmc_42005573_s00 | academic_abstract)
+While education is among the most consistent predictors of cognitive health and dementia risk, it is unclear whether this reflects the benefits of schooling itself or other factors such as underlying genetic predispositions or family-based inequality.
+
+[32] (epmc_42005573_s02 | academic_abstract)
+Using data from the IGEMS Consortium of over 4500 twins from seven cohorts in the USA, Sweden, Denmark, and Australia, we examine how genetic propensity for education and national/historical contexts of inequality shape dementia risk in later life.
+
+[33] (epmc_42005573_s03 | academic_abstract)
+Dementia risk was measured with the Latent Dementia Index, a validated continuous indicator of likelihood of dementia, while key predictors included both attained education, a polygenic score for educational attainment (PGS-ED), and cohort- and country-specific Gini indices of educational inequality (GINI-ED).
+
+[34] (epmc_42001614_s02 | academic_abstract)
+This study aimed to evaluate the cross-cultural consistency of the ACEs-education association and to identify the underlying genetic determinants of educational resilience.
+
+[35] (epmc_42001614_s03 | academic_abstract)
+Methods This multi-cohort study included 127,571 UK Biobank participants, 27,128 from the Icelandic Stress-and-Gene-Analysis (SAGA) Cohort, and 4910 from the China Severe Trauma Cohort (CSTC).
+
+[36] (epmc_42001614_s05 | academic_abstract)
+In the UK Biobank and CSTC, we performed stratification analyses by polygenic score (PGS) for educational attainment to evaluate the modifying role of genetic predisposition.
+
+[37] (epmc_42464625_s02 | academic_abstract)
+Aims To investigate antidepressant change patterns in depression and non-depression indications and assess clinical and genetic factors associated with outcomes of antidepressant treatment.
+
+[38] (epmc_42464625_s04 | academic_abstract)
+Genetic analyses including heritability estimation, genetic correlation and polygenic score association were performed.
+
+[39] (epmc_42464625_s10 | academic_abstract)
+Genetic analyses identified two novel variants associated with early discontinuation of selective serotonin reuptake inhibitors.
+
+[40] (epmc_PPR1077165_s01 | academic_abstract)
+However, it is unclear whether these associations are driven by genetic liability to these conditions, with possible developmental differences.
+
+[41] (epmc_PPR1077165_s02 | academic_abstract)
+We examined multivariable associations between polygenic scores (PGS) for attention-deficit hyperactivity disorder (ADHD), autism spectrum disorder (ASD), schizophrenia, bipolar disorder, depression, anxiety and three outcomes: peer problems, educational attainment/NEET (not in education, employment or training) and suicidality, in childhood, adolescence and young-adulthood.
+
+[42] (epmc_PPR1077165_s08 | academic_abstract)
+These findings suggest that genetic liability to neurodevelopmental and psychiatric conditions are associated with a range of social/functional outcomes, although the strength and direction of association varies by PGS, outcome and development stage.
+
+[43] (epmc_PPR930000_s03 | academic_abstract)
+Through Genomic Structural Equation Modelling we dissected the genetic contribution to schizophrenia, identifying 63 SNPs uniquely associated with schizophrenia (SZspecific) and 78 shared with bipolar disorder (PSYshared).
+
+[44] (epmc_PPR930000_s04 | academic_abstract)
+Both schizophrenia (rg = -0.22) and SZspecific (rg = -0.24) were genetically negatively correlated with IQ, the correlations between bipolar disorder and PSYshared with IQ were less pronounced (both rg = -0.07).
+
+[45] (epmc_PPR930000_s08 | academic_abstract)
+Our findings underscore the utility of genetic methods in dissecting neuropsychiatric disorders, supporting the existence of two possible pathways to schizophrenia: one shared with bipolar disorder and another with stronger neurodevelopmental underpinnings.
+
+[46] (epmc_43137193_s01 | academic_abstract)
+However, recent genetic studies suggest there are no direct genetic associations between these traits and AD.
+
+[47] (epmc_43137193_s03 | academic_abstract)
+To reconcile this discrepancy, it is important to investigate potential indirect genetic pathways.
+
+[48] (epmc_43137193_s05 | academic_abstract)
+This study aims to explore these genetic connections.
+
+[49] (epmc_42752569_s00 | academic_abstract)
+Although educational attainment is heritable, years-of-education (EduYears) measures are not designed to show how genetic associations vary across discrete educational milestones.
+
+[50] (epmc_42752569_s01 | academic_abstract)
+In the Norwegian Mother, Father and Child Cohort Study (MoBa; N = 120,527) and the Norwegian Twin Registry (N = 8,910), we combined genome-wide association studies (GWAS), polygenic indices (PGIs), and twin models to characterize genetic associations with high-school completion and bachelor's, master's, and doctoral attainment.
+
+[51] (epmc_42752569_s02 | academic_abstract)
+In transition-specific analyses conditional on prior attainment, observed-scale common-variant heritability (h2SNP) and PGI discrimination followed an inverse-U pattern, peaking for progression from high-school completion to attainment of at least a bachelor's degree (HS → BSc + ; h2SNP ≈ 0.14; R2Tjur ≈ 0.05) and declining at postgraduate transitions.
+
+[52] (epmc_40921796_s01 | academic_abstract)
+However, the genetic mechanisms underlying the intergenerational transmission of depression remain unclear.
+
+[53] (epmc_40921796_s02 | academic_abstract)
+We used genetic, family history, and diagnostic data from 11,875 9-10 year-old children from the Adolescent Brain Cognitive Development study.
+
+[54] (epmc_40921796_s03 | academic_abstract)
+We estimated and investigated the children's polygenic scores (PGSs) for 30 distinct traits and their association with a family history of depression (including grandparents and parents) and the children's overall psychopathology through logistic regression analyses.
+
+[55] (epmc_PPR1293754_s00 | academic_abstract)
+Abstract We conducted genome-wide meta-analyses (N = 141,505; Estonian Biobank and Norwegian Mother, Father and Child Cohort Study) with polygenic score-based validation (N = 19,857; Dutch Lifelines cohort) of self-reported attention-deficit/hyperactivity disorder (ADHD) symptoms in adults from the general population.
+
+[56] (epmc_PPR1293754_s01 | academic_abstract)
+We identified eight genetic loci associated with either total symptoms, inattention or hyperactivity-impulsivity domains.
+
+[57] (epmc_PPR1293754_s02 | academic_abstract)
+Distinct genetic architectures underlying the two symptom domains were demonstrated by their moderate genetic correlation (r g =0.35, 95% CI 0.26 to 0.43) and by contrasting genetic association patterns across other phenotypes and medical conditions.
+
+[58] (epmc_PPR1344850_s00 | academic_abstract)
+Abstract Introduction: Psychiatric disorders show substantial genetic overlap, but the mechanisms underlying this shared liability remain poorly understood.
+
+[59] (epmc_PPR1344850_s01 | academic_abstract)
+Biobehavioral traits such as neuroticism and cognitive ability are heritable and genetically correlated with multiple psychiatric disorders, and may contribute to shared genetic risk.
+
+[60] (epmc_PPR1344850_s02 | academic_abstract)
+We investigated whether these traits account for genetic correlations among nine major psychiatric disorders; anorexia nervosa, anxiety, attention deficit hyperactivity disorder, autism spectrum disorder, bipolar disorder, depression, obsessive-compulsive disorder, post-traumatic stress disorder and schizophrenia.
+
+[61] (epmc_42268594_s02 | academic_abstract)
+Objective To assess changes in the genetic risk profile of individuals diagnosed with ASD or ADHD by year of incident diagnosis and explore results in comparison with those expected under simulated scenarios.
+
+[62] (epmc_42268594_s06 | academic_abstract)
+Regression models tested changes in the mean genetic risk profile of individuals diagnosed in each consecutive year (1994-2016), adjusting for age, sex, and ancestry.
+
+[63] (epmc_42268594_s07 | academic_abstract)
+Main outcomes Polygenic scores for psychiatric (ADHD, ASD, depression, bipolar, and schizophrenia) and cognitive-behavioral (addiction, educational attainment, IQ, neuroticism, and risk-taking) outcomes were used to capture genetic risk profiles of diagnosed individuals.
+
+[64] (epmc_42092107_s01 | academic_abstract)
+However, the shared genetic architecture between WM structural connectome and fluid intelligence remains largely unknown.
+
+[65] (epmc_42092107_s02 | academic_abstract)
+In this study, we analyzed diffusion-weighted MRI data from 26,655 UK Biobank participants to construct individual WM connectome and performed genome-wide association analyses on global and regional network topology.
+
+[66] (epmc_42092107_s04 | academic_abstract)
+Genetic correlations with fluid intelligence were observed for 128 brain regions, with 44 and 3 regions sharing SNPs within chromosomes 6q21 and 3p21.1, respectively.
+
+[67] (epmc_42997597_s02 | academic_abstract)
+Here, we investigated the role of lifestyle and socioeconomic traits as mediators of the MDD-T2D relationship using genetic data.
+
+[68] (epmc_42997597_s03 | academic_abstract)
+Methods Using genome-wide association study (GWAS) summary statistics, we tested whether the genetic correlation ( r g ) between MDD ( n = 2,000,702) and T2D ( n = 1,812,017) was influenced by lifestyle (physical activity and sedentary time [ n = 95,776], cigarettes per day [ n = 618,489], and drinks per week [ n = 941,280]) and socioeconomic (educational attainment [ n = 293,723] and poverty factor [ n = 453,689]) traits.
+
+[69] (epmc_42997597_s06 | academic_abstract)
+Results The strong genetic correlation between MDD and T2D ( r g = 0.184, p = 3.5 × 10 -37 ) was attenuated when accounting for cigarettes per day (partial r g = 0.098), physical activity (partial r g = 0.141), educational attainment (partial r g = 0.115), and poverty (partial r g = 0.118).
+
+[70] (epmc_41006202_s00 | academic_abstract)
+Childhood brain development involves dynamic remodeling shaped by genetic influences contributing to long-term neurodevelopmental variation.
+
+[71] (epmc_41006202_s01 | academic_abstract)
+Here we report integrative analyses of over 8600 children, using 7 brain imaging-derived phenotype (IDP) modalities, polygenic scores (PGS) of 33 complex traits, and 266 cognitive and psychological phenotypes.
+
+[72] (epmc_41006202_s02 | academic_abstract)
+Most brain IDPs show low-to-moderate SNP-based heritability, lower than typically observed in adults.
+
+[73] (epmc_42801432_s00 | academic_abstract)
+Assortative mating (AM) shapes population structure and genetic architecture, yet its temporal dynamics remain incompletely understood.
+
+[74] (epmc_42801432_s01 | academic_abstract)
+Using UK Biobank (UKB) spouse pairs (N = 82,398), full siblings (N = 16,273), and large unrelated samples from the UKB (N = 333,491) and All of Us Research Program (N = 228,875), we examined phenotypic and genetic assortment for eight behavioral, anthropometric, and socioeconomic traits.
+
+[75] (epmc_42801432_s03 | academic_abstract)
+Spousal polygenic score (PGS) correlations were smaller but robust, with the largest effects for educational attainment (r spousePGS = 0.16), height (r spousePGS = 0.08), and smoking initiation (r spousePGS = 0.06).
+
+[76] (epmc_42841245_s01 | academic_abstract)
+Genetic factors may contribute to earlier onset, but molecular genetic research into symptom onset and severity remains limited.
+
+[77] (epmc_42841245_s02 | academic_abstract)
+Aims We investigated: (a) age at onset of behavioural symptoms and low weight, including sex and gender differences; and (b) the single-nucleotide polymorphism (SNP)-based heritability and cross-trait polygenic associations of symptoms, onset, and severity.
+
+[78] (epmc_42841245_s03 | academic_abstract)
+Method Participants ( n = 24 973) of genetically derived European ancestry were from the National Institute for Health and Care Research BioResource, including the Genetic Links to Anxiety and Depression Study, the Eating Disorders Genetics Initiative UK and the COVID-19 Psychiatry and Neurological Genetics study.
+
+[79] (epmc_42060716_s00 | academic_abstract)
+Contemporary genomic studies of complex traits, such as genome-wide association studies and polygenic index (PGI) analyses, frequently include the principal components of the genotype matrix (PCs) among their adjustments for population stratification.
+
+[80] (epmc_42060716_s01 | academic_abstract)
+In this paper, we explore the extent to which we may be discounting direct genetic effects by adjusting for PCs.
+
+[81] (epmc_42060716_s02 | academic_abstract)
+Using family-based models that control for parental genotype in the UK Biobank, we find that PCs capture direct genetic effects on all nine phenotypes we tested.
+
+[82] (epmc_43073453_s03 | academic_abstract)
+Mendelian randomization analyses supported these opposing patterns: genetically predicted television viewing time was associated with poorer cognitive performance and lower left insula volume, with two-step MR suggesting 14.8% mediation through the left insula and exploratory signals of weaker insula/anterior cingulate-frontal control connectivity.
+
+[83] (epmc_43073453_s04 | academic_abstract)
+Genetically predicted computer use time was associated with better cognitive performance and exploratory signals of higher parietal-frontal connectivity.
+
+[84] (epmc_43087804_s00 | academic_abstract)
+This narrative review examines the expansion of human genetics beyond disease susceptibility to variation in human function, development, and phenotypic outcomes.
+
+[85] (epmc_43087804_s01 | academic_abstract)
+In this regard, we define human potential as genetically influenced variation in what individuals may develop or achieve under different biological and environmental conditions.
+
+[86] (epmc_43087804_s02 | academic_abstract)
+Its genetic architecture is highly polygenic and shaped by pleiotropy, genetic background, developmental and regulatory context, gene-environment interplay, and genetic influences on response and adaptation.
+
+[87] (epmc_42271183_s02 | academic_abstract)
+Or do their interpretations of genetic correlates of inequality need to include reference to constructivist processes that have defined the genetic mix that has come to be rewarded in a society?
+
+[88] (epmc_42271183_s04 | academic_abstract)
+Using simulations that distinguish context-dependent from context-independent genetic variability, it is shown that the field always needs to make untestable assumptions about the nature of genetic differences.
+
+[89] (epmc_40140606_s01 | academic_abstract)
+SES clusters in families and geographically, and is robustly associated with genetic effects.
+
+[90] (epmc_40140606_s03 | academic_abstract)
+We then discuss recent findings in genomics research in light of the hypothesis that SES is a dynamic social construct that involves genetically influenced traits that help in achieving or retaining a socio-economic position, and can affect the distribution of genes associated with such traits.
+
+[91] (epmc_40140606_s05 | academic_abstract)
+Genomics research is revealing previously concealed genetic consequences of the way society is organized, yielding insights that should be approached with caution in pursuit of a fair and functional society.
+
+[92] (epmc_PPR1245140_s00 | academic_abstract)
+Genomic insights into psychiatric disorders remain heavily skewed toward European populations.
+
+[93] (epmc_PPR1245140_s01 | academic_abstract)
+In European-ancestry studies, educational attainment is typically negatively genetically correlated with major depression but paradoxically positively correlated with schizophrenia, raising the question of whether these relationships generalize across ancestries.
+
+[94] (epmc_PPR1245140_s03 | academic_abstract)
+Using EAS GWAS summary statistics for major depressive disorder (MDD), schizophrenia (SZ), and educational attainment (EDU), we applied multi-trait (MTAG) and pleiotropy-informed (PLEIO) analyses to characterize shared genetic architecture across these traits.
+
+[95] (epmc_42995184_s00 | academic_abstract)
+The exposome has been conceptualised as the sum of environmental exposures across the life course, but these exposures are unlikely to be independent of genetic influences.
+
+[96] (epmc_42995184_s01 | academic_abstract)
+We tested whether nine polygenic scores for psychiatric, cognitive, personality and comparison traits were associated with 49 environmental risk factors in 307,493 UK Biobank participants.
+
+[97] (epmc_42995184_s03 | academic_abstract)
+ADHD, educational attainment, major depression, schizophrenia and bipolar disorder polygenic scores showed the broadest profiles, but the pattern of association differed substantially across traits.
+
+[98] (epmc_41286433_s00 | academic_abstract)
+Delay discounting (DD), a person's preference for smaller immediate rewards over larger delayed rewards, is a heritable trait that is associated with psychiatric and physical outcomes, yet the biological mechanisms underlying these links are not known.
+
+[99] (epmc_41286433_s01 | academic_abstract)
+We performed a GWAS of DD using 134,935 23andMe research participants and identified 11 genome-wide significant loci.
+
+[100] (epmc_41286433_s03 | academic_abstract)
+The SNP-heritability of DD was 9.85 ± 0.57%.
+
+[101] (epmc_42103730_s00 | academic_abstract)
+The role of environmental, developmental, and psychological processes in translating genetic dispositions into observed academic achievement remains under-investigated.
+
+[102] (epmc_42103730_s01 | academic_abstract)
+Here, we examine whether non-cognitive skills-including motivation, attitudes, and emotional and behavioural functioning-mediate the genetic prediction of academic achievement across development.
+
+[103] (epmc_42103730_s03 | academic_abstract)
+We find that non-cognitive skills mediate between less than 5 and up to 64% of the genetic prediction of academic achievement.
+
+[104] (epmc_42299551_s03 | academic_abstract)
+We analyzed genetic instruments related to exposure to different types of anesthesia and the number of surgical operations, in conjunction with 39 genome-wide association study datasets covering a broad range of neurodevelopmental, cognitive, and behavioral outcomes.
+
+[105] (epmc_42548051_s02 | academic_abstract)
+Methods Single-nucleotide polymorphisms (SNPs) associated with Townsend deprivation index (TDI) or household income from the UK Biobank (N = 462,464 and N = 397,751, respectively) and EA from the Social Science Genetic Association Consortium (N = 3,037,499) were selected as instrumental variables.
+
+[106] (epmc_42548051_s07 | academic_abstract)
+Similarly, genetically proxied household income was not associated with AF risk (OR = 1.233, 95% CI: 0.808-1.881, p = 3.30E-01; OR = 0.941, 95% CI: 0.755-1.173, p = 5.90E-01).
+
+[107] (epmc_42548051_s08 | academic_abstract)
+However, higher genetically proxied EA was associated with lower AF risk in FinnGen (OR = 0.745, 95% CI: 0.653-0.849, p = 1.00E-05) and Nielsen et al.
+
+[108] (epmc_41704843_s01 | academic_abstract)
+Methods Based on summary statistics of existing genome-wide association studies in East Asian ancestry (EAS) and European ancestry (EUR) populations, we tested the associations of polygenic scores (PGSs) for schizophrenia (SCZ) and major depression (MD) with 254 phenotypes in 100,640 Chinese adults.
+
+[109] (epmc_41704843_s02 | academic_abstract)
+We also conducted genetic correlation and Mendelian randomization analyses to assess the consistency of these associations across ancestries and infer causality.
+
+[110] (epmc_41704843_s05 | academic_abstract)
+Across populations, opposing genetic correlations were observed between smoking initiation and SCZ (inverse in the EAS population, positive in the EUR population) and between body mass index and MD (inverse in the EAS population, positive in the EUR population).
+
+[111] (epmc_PPR1308921_s02 | academic_abstract)
+This complex relationship is also reflected in studies that have examined the genetic overlap between the two traits.
+
+[112] (epmc_PPR1308921_s04 | academic_abstract)
+To explore this, we applied a combination of polygenic score and Mendelian randomisation analyses using publicly available genome-wide summary statistics and phenotypic measures of autism and alcohol consumption from UK Biobank.
+
+[113] (epmc_PPR1308921_s05 | academic_abstract)
+LD score regression analyses did not provide evidence of a genetic correlation between genetic liability for autism and drinks consumed per week (r g =-0.08; CI95%=-0.19, 0.03).
+
+[114] (epmc_43086300_s00 | academic_abstract)
+Brain-wide association studies have linked brain structure to complex mental health phenotypes, yet the genetic underpinnings of these effects remain largely unclear.
+
+[115] (epmc_43086300_s01 | academic_abstract)
+Here, we leverage multimodal neuroimaging, behavioral and genetic data from the UK Biobank to develop an integrative framework combining brain-wide association studies and GWAS to elucidate how genetic variants affect the relationship between brain structure and mental health.
+
+[116] (epmc_43086300_s03 | academic_abstract)
+Using GWAS, we subsequently identify 30 and 15 independent significant variants respectively for each mode, indicating distinct genetic architectures with no signal overlap.
+
+[117] (epmc_40956885_s02 | academic_abstract)
+We investigated phenotypic and genetic correlates of never having had sex in ~400,000 UK residents aged 39 to 73 and ~13,500 Australian residents aged 18 to 89.
+
+[118] (epmc_40956885_s06 | academic_abstract)
+Common genetic variants explained 17% (SE = 4%) and 14% (SE = 3%) of variation in sexlessness in men and women, with a genetic correlation between sexes of 0.56 (SE = 0.17).
+
+[119] (epmc_40956885_s07 | academic_abstract)
+Polygenic scores predicted a range of related outcomes in the Australian dataset.
+
+[120] (epmc_PPR1350495_s01 | academic_abstract)
+Polygenic scores (PGSs) for smoking persistence may provide insight into cessation timing across diverse populations.
+
+[121] (epmc_PPR1350495_s02 | academic_abstract)
+This study examined the association between a multi-ancestry PGS for smoking persistence and smoking cessation timing in a genetically diverse population.
+
+[122] (epmc_PPR1350495_s03 | academic_abstract)
+Methods This study included 139,129 current and former smokers with genetic data from the All of Us Research Program.
+
+[123] (epmc_40455129_s02 | academic_abstract)
+Predicting symptom changes based solely on clinical variables is challenging, and genetic data could offer additional insights into who might benefit most from ICBT.
+
+[124] (epmc_40455129_s03 | academic_abstract)
+We conducted a study of 2,668 adults (62% women, average age 35.6) from the Swedish MULTI-PSYCH cohort, to investigate the association between polygenic scores (PGS) for eight psychiatric and cognitive traits and symptom change after ICBT.
+
+[125] (epmc_42400756_s00 | academic_abstract)
+A central challenge in polygenic risk prediction is measuring and controlling for confounding due to population stratification.
+
+[126] (epmc_42400756_s01 | academic_abstract)
+Standard approaches include adjusting for leading principal components (PCs) of genetic variation and using linear mixed models in genome-wide association studies (GWAS).
+
+[127] (epmc_42400756_s02 | academic_abstract)
+Evidence of adequate control is typically inferred from reductions in the linkage disequilibrium score regression (LDSC) intercept and the preservation of polygenic risk score (PRS) performance in within-sibling settings.
+
+[128] (epmc_PPR1216368_s00 | academic_abstract)
+The most highly predictive polygenic scores in the behavioural sciences are for cognitive traits, especially general cognitive ability (g) and educational attainment.
+
+[129] (epmc_PPR1216368_s01 | academic_abstract)
+We combined polygenic scores derived from genome-wide association studies of adult g and educational attainment to create adult ‘polygenic g scores’ which we used to chart the course of cognitive development of 10,000 white British children from toddlerhood through early adulthood.
+
+[130] (epmc_PPR1216368_s03 | academic_abstract)
+Polygenic g score showed minimal prediction in toddlerhood, modest prediction in childhood, and substantial prediction by early adulthood accounting for 12% of the variance.
+
+[131] (epmc_PPR1313946_s00 | academic_abstract)
+Parental genotypes may influence offspring outcomes through the environments parents provide, a process known as genetic nurture, but estimating such effects from polygenic scores is complicated jointly by measurement error, unobserved genetic variation, and assortative mating.
+
+[132] (epmc_PPR1313946_s01 | academic_abstract)
+Here, we introduce RAVEL, a structural equation modeling framework that uses two independently constructed polygenic scores for the same trait to estimate latent genetic liability associations in parent-offspring trios and to distinguish direct and non-transmitted genetic associations.
+
+[133] (epmc_PPR1313946_s02 | academic_abstract)
+Through analytic derivations and simulations, we show that naive trio regressions can produce spurious non-zero parental coefficients, attenuate genuine genetic nurture effects, and obscure asymmetric parental effects, whereas RAVEL recovers unbiased estimates of the underlying coefficients when the assortative mating history and the extent of unobserved genetic variation are correctly specified.
+
+[134] (epmc_40770434_s00 | academic_abstract)
+The extent to which genetic predisposition contributes to late-life depression risk, particularly after age 70, remains unclear, despite the high prevalence of depression in this age group and the variability in risk factors by age.
+
+[135] (epmc_40770434_s01 | academic_abstract)
+This study investigated the association between a polygenic score (PGS) and depression outcomes, including severity, trajectories of depression, and antidepressant medication use, in a longitudinal cohort of 12,029 genotyped older adults of European descent aged ≥70 years, with no history of diagnosed cardiovascular disease events, dementia, or permanent physical disability at baseline.
+
+[136] (epmc_40770434_s03 | academic_abstract)
+The PGS was derived using the latest Psychiatric Genomics Consortium data for major depression.
+
+[137] (epmc_PPR1212285_s01 | academic_abstract)
+Using data from ∼40,000 women and ∼10,000 men in the Estonian Biobank, we examine sex-specific associations between EA polygenic scores ( PGS EA ) and completed fertility.
+
+[138] (epmc_PPR1212285_s02 | academic_abstract)
+The PGS EA captures an individual’s genetic predisposition to completing higher levels of education, and can also be constructed separately for cognitive and non-cognitive EA components.
+
+[139] (epmc_PPR1212285_s03 | academic_abstract)
+We find that PGS EA is negatively associated with fertility among women, with a significantly stronger association for the non-cognitive than the cognitive EA polygenic score.
+
+[140] (epmc_PPR1317738_s02 | academic_abstract)
+Methods Two-sample Mendelian randomization (MR) was used to examine the effect of genetic liability to ADHD on overall migraine and on migraine subtypes defined by aura status.
+
+[141] (epmc_PPR1317738_s04 | academic_abstract)
+Results MR provided evidence for an effect of ADHD genetic liability on overall migraine risk (OR = 1.48, 95% CI =1.2, 1.82), with similar effect sizes for migraine with aura (MA) (OR=1.52, 95% CI = 1.18, 1.96) and migraine without aura (MO) (OR = 1.65, 95% CI = 1.19, 2.31).
+
+[142] (epmc_PPR1317738_s07 | academic_abstract)
+Conclusion Our findings provide evidence that ADHD common variant genetic liability increases migraine risk, including both MA and MO.
+
+[143] (epmc_41764167_s01 | academic_abstract)
+We investigated the contribution of common and rare genetic variants to early stimulant discontinuation using data from 18,362 individuals with ADHD (31% female) initiating stimulants in iPSYCH, a Danish population-based case-cohort linked to national registers.
+
+[144] (epmc_41764167_s03 | academic_abstract)
+We examined genetic differences by age groups, estimated SNP-heritability (h 2 SNP ), conducted genome-wide association studies (GWAS), polygenic score (PGS) analyses, and assessed associations with protein truncating variants (PTV).
+
+[145] (epmc_41764167_s05 | academic_abstract)
+Age-stratified analyses (cut-off: age 16) revealed low genetic correlation (r₉ = 0.23, 95% CI: -0.37, 0.83) between children and adolescents/adults.
+
+[146] (epmc_PPR1265127_s04 | academic_abstract)
+We tested for shared genetic architecture using linkage disequilibrium score regression, examined associations between polygenic risk scores for eight cognitive, neurodevelopmental, and psychiatric traits and developmental and behavioural outcomes within the cleft population, compared polygenic risk scores between cases and controls, burden between ND-CNV carriers and non-carriers, and employed two-sample Mendelian randomization to test whether genetic liability to cleft causally influences neurodevelopmental outcomes.
+
+[147] (epmc_PPR1265127_s09 | academic_abstract)
+Conclusions The increased neurodevelopmental risk observed in CL/P does not appear to be explained by shared common genetic architecture with psychiatric disorders, contrasting with established rare variant contributions.
+
+[148] (epmc_PPR1265127_s10 | academic_abstract)
+Polygenic risk scores for neurodevelopmental traits predict behavioural outcomes within the cleft population similarly to the general population, indicating these genetic factors operate independently of cleft status but remain clinically relevant.
+
+[149] (epmc_42338424_s04 | academic_abstract)
+We conducted two-sample Mendelian randomization (MR) using data from the Mendelian Randomization in Pregnancy (MR-PREG) collaboration (77 683-707 797 pregnancies) and multivariable MR (MVMR) accounting for genetically-proxied adiposity.
+
+[150] (epmc_43073249_s00 | academic_abstract)
+Educational attainment and mental health are associated from childhood, but less is known about how this association is reflected within families, where children's genetic variation is correlated with both parental genotypes and family environments.
+
+[151] (guardian_science_2025_sep_24_huntingtons-disease-treated-successfully-for-first-time-in-gene-therapy-trial_s000 | media_article)
+Huntington’s disease, a devastating degenerative illness that runs in families, has been treated successfully for the first time in a breakthrough gene therapy trial.
+
+[152] (guardian_science_2025_sep_24_huntingtons-disease-treated-successfully-for-first-time-in-gene-therapy-trial_s001 | media_article)
+The disease, caused by a single gene defect, steadily kills brain cells leading to dementia, paralysis and ultimately death.
+
+[153] (guardian_science_2025_sep_24_huntingtons-disease-treated-successfully-for-first-time-in-gene-therapy-trial_s003 | media_article)
+The gene therapy slowed the progress of the disease by 75% in patients after three years.
+
+[154] (guardian_science_2019_may_11_neuroscientist-dr-hannah-critchlow-science-of-fate-interview_s003 | media_article)
+On one hand, we know more about how genetics drives our lives, yet we also have more good evidence for things that we can do to shape our own outcomes.
+
+[155] (guardian_science_2019_may_11_neuroscientist-dr-hannah-critchlow-science-of-fate-interview_s010 | media_article)
+The genes, the basic neural circuitry that acts as foundation for his life is already there.
+
+[156] (guardian_science_2019_may_11_neuroscientist-dr-hannah-critchlow-science-of-fate-interview_s014 | media_article)
+But now there’s a lot of information coming out of the genomics revolution, particularly studying how neural circuits are laid down under the direction of DNA in babies at just 20 weeks’ gestation and we’re seeing a lot of behaviours are ingrained or coded from very early on.
+
+[157] (guardian_science_2022_jun_19_where-science-meets-fiction-the-dark-history-of-eugenics_s002 | media_article)
+Though Mendel is invariably described as a friar, his formidable legacy is not in Augustinian theology, but in the mainstream science of genetics.
+
+[158] (guardian_science_2022_jun_19_where-science-meets-fiction-the-dark-history-of-eugenics_s005 | media_article)
+What Mendel had discovered were the rules of inheritance.
+
+[159] (guardian_science_2022_jun_19_where-science-meets-fiction-the-dark-history-of-eugenics_s006 | media_article)
+Characteristics were inherited in discrete units – what we now call genes – and the way these units flowed through pedigrees followed neat mathematical patterns.
+
+[160] (guardian_science_2025_mar_19_cat-owners-asked-to-share-pets-quirks-for-genetic-study_s000 | media_article)
+Cat owners are being asked share their pet’s quirky traits and even post researchers their fur in an effort to shed light on how cats’ health and behaviour are influenced by their genetics.
+
+[161] (guardian_science_2025_mar_19_cat-owners-asked-to-share-pets-quirks-for-genetic-study_s001 | media_article)
+The scientists behind the project, Darwin’s Cats, are hoping to enrol 100,000 felines, from pedigrees to moggies, with the DNA of 5,000 cats expected to be sequenced in the next year.
+
+[162] (guardian_science_2025_mar_19_cat-owners-asked-to-share-pets-quirks-for-genetic-study_s002 | media_article)
+The team say the goal is to produce the world’s largest feline genetic database.
+
+[163] (guardian_science_2018_nov_11_nature-or-nurture-debate-three-identical-strangers-film_s017 | media_article)
+They possessed the same complements of genes and, as young adults, they were indistinguishable.
+
+[164] (guardian_science_2018_nov_11_nature-or-nurture-debate-three-identical-strangers-film_s021 | media_article)
+But most importantly of all, the documentary is a timely illustration of the unexpected ways that genes and life events interact to shape us.
+
+[165] (guardian_science_2018_nov_11_nature-or-nurture-debate-three-identical-strangers-film_s022 | media_article)
+And that is crucial – for once again genetics is back in the news.
+
+[166] (guardian_science_2022_aug_20_fears-over-chinas-access-to-genetic-data-of-uk-citizens_s000 | media_article)
+Rising political and security tensions between Beijing and the west have prompted calls for a review of the transfer of genetic data to China from a biomedical database containing the DNA of half a million UK citizens.
+
+[167] (guardian_science_2022_aug_20_fears-over-chinas-access-to-genetic-data-of-uk-citizens_s001 | media_article)
+The UK Biobank said it had about 300 projects under which researchers in China were accessing “detailed genetic information” or other health data on volunteers.
+
+[168] (guardian_science_2022_aug_20_fears-over-chinas-access-to-genetic-data-of-uk-citizens_s017 | media_article)
+Launched in 2006 with the goal of furthering open science, the UK Biobank project, partly funded by the Department of Health, stores in-depth genetic and health information on about 500,000 people.
+
+[169] (guardian_science_2023_sep_19_google-deepmind-ai-tool-assesses-dna-mutations-for-harm-potential_s000 | media_article)
+Scientists at Google DeepMind have built an artificial intelligence program that can predict whether millions of genetic mutations are either harmless or likely to cause disease, in an effort to speed up research and the diagnosis of rare disorders.
+
+[170] (guardian_science_2023_sep_19_google-deepmind-ai-tool-assesses-dna-mutations-for-harm-potential_s001 | media_article)
+The program makes predictions about so-called missense mutations, where a single letter is misspelt in the DNA code.
+
+[171] (guardian_science_2023_sep_19_google-deepmind-ai-tool-assesses-dna-mutations-for-harm-potential_s002 | media_article)
+Such mutations are often harmless but they can disrupt how proteins work and cause diseases from cystic fibrosis and sickle-cell anaemia to cancer and problems with brain development.
+
+[172] (guardian_science_2018_nov_11_aubrey-manning-obituary_s002 | media_article)
+In a series of experiments at Oxford and Edinburgh universities – he was professor of natural history (1973-97) at the latter – Aubrey showed how mutations in genes that affect the behaviour of fruit flies could lead to reproductive isolation, a key mechanism in the creation of new species.
+
+[173] (guardian_science_2018_nov_11_aubrey-manning-obituary_s003 | media_article)
+This work laid the foundation for the modern study of the evolutionary genetics of behaviour.
+
+[174] (guardian_science_2024_oct_18_what-is-genomic-prediction-and-can-embryos-really-be-screened-for-iq_s000 | media_article)
+There is broad scientific consensus that intelligence is partly inherited and that genes play a significant role.
+
+[175] (guardian_science_2024_oct_18_what-is-genomic-prediction-and-can-embryos-really-be-screened-for-iq_s001 | media_article)
+But pinning this incredibly complex trait down to precise contributions from specific genes is a far more thorny scientific challenge – and claims of being able to produce meaningful IQ “gains” in the context of embryo screening are widely viewed as contentious.
+
+[176] (guardian_science_2024_oct_18_what-is-genomic-prediction-and-can-embryos-really-be-screened-for-iq_s003 | media_article)
+Complex traits, such as IQ, are not determined by a single mutation, but are influenced by the tiny contributions of thousands of genes that have only become detectable with the advent of vast genetic databases, such as UK Biobank.
+
+[177] (guardian_science_article_2024_jun_30_great-science-uncomfortable-history-sir-gustav-nossal-and-the-long-tail-of-eugenics-ntwnfb_s024 | media_article)
+A year later he told a Fabian Society symposium at the Kew Town Hall in Melbourne that one answer to the proliferation of genetic diseases was for mankind to practise what a report in the Age called “some effective and acceptable form of eugenics”.
+
+[178] (guardian_science_article_2024_jun_30_great-science-uncomfortable-history-sir-gustav-nossal-and-the-long-tail-of-eugenics-ntwnfb_s025 | media_article)
+The report summarised that practice, saying: “Strong social pressures could be brought to bear on people possessing harmful genes to adopt children rather than have their own ... it should be possible to introduce into the future world community a mild, but nonetheless definite, social pressure for the brightest individuals to have the most children.”
+
+[179] (guardian_science_article_2024_jun_30_great-science-uncomfortable-history-sir-gustav-nossal-and-the-long-tail-of-eugenics-ntwnfb_s029 | media_article)
+“In fact, much recent writing on eugenics stresses instead the value of negative or remedial eugenics … the identification of human genetic characteristics that are positively harmful, and medical counselling that points out the risks involved in the possessor’s becoming a parent.”
+
+[180] (guardian_science_2018_nov_24_sperm-donor-man-who-fathered-200-children_s060 | media_article)
+Children born before 2005 do not get the same right to know, but what has changed for them is the rise of consumer DNA testing.
+
+[181] (guardian_science_2018_nov_24_sperm-donor-man-who-fathered-200-children_s061 | media_article)
+Services such as AncestryDNA and 23andMe offer low-cost reports in weeks, including genetic matches to other people who have submitted samples to their growing databases.
+
+[182] (guardian_science_2018_nov_24_sperm-donor-man-who-fathered-200-children_s062 | media_article)
+In Holland, several family reunion TV shows have emerged in this era of genetic accessibility.
+
+[183] (guardian_science_2022_oct_08_placebos-expert-kathryn-t-hall-effect-painkillers-interview_s038 | media_article)
+We have also started to look at genetics, which has been my research focus.
+
+[184] (guardian_science_2022_oct_08_placebos-expert-kathryn-t-hall-effect-painkillers-interview_s039 | media_article)
+The genes that influence your placebo response can be called your “placebome”.
+
+[185] (guardian_science_2024_oct_14_ai-gives-voice-to-dead-animals-in-cambridge-exhibition_s021 | media_article)
+“Even with advanced techniques, the dodo’s return would require not just our DNA but the delicate ecosystem of Mauritius that supported our kind,” it said.
+
+[186] (guardian_science_2024_oct_14_ai-gives-voice-to-dead-animals-in-cambridge-exhibition_s022 | media_article)
+“It’s a poignant reminder that the true essence of any life goes beyond the genetic code – it’s intricately woven into its natural habitat.”
+
+[187] (guardian_science_2021_aug_12_woolly-mammoth-walked-far-enough-circle-earth-twice-study_s006 | media_article)
+The team analysed ancient DNA from Kik’s remains, revealing the animal was a male, and then turned their attention to one of his 1.7-metre-long tusks.
+
+[188] (guardian_science_2021_aug_12_woolly-mammoth-walked-far-enough-circle-earth-twice-study_s024 | media_article)
+Love Dalén, a professor of evolutionary genetics at the Centre for Palaeogenetics in Stockholm, who was not involved in the work, said it was the first time the movements of a long-dead animal had been tracked in such exceptional detail.
+
+[189] (guardian_science_article_2024_jun_07_what-are-off-the-charts-breakthroughs-cancer-treatments_s016 | media_article)
+The first, for prostate cancer, involves a DNA sample collected with a simple spit test.
+
+[190] (guardian_science_article_2024_jun_07_what-are-off-the-charts-breakthroughs-cancer-treatments_s018 | media_article)
+It works by looking for genetic signals in the saliva that are linked to prostate cancer.
+
+[191] (guardian_science_2023_feb_26_does-gene-editing-hold-the-key-to-improving-mental-health_s008 | media_article)
+The reasons are still unclear, but there is growing evidence that part of the answer lies in epigenetics – processes that modify the function of our genes without changing the genetic code.
+
+[192] (guardian_science_2023_feb_26_does-gene-editing-hold-the-key-to-improving-mental-health_s009 | media_article)
+Many researchers now think that childhood trauma biologically embeds itself in our bodies, alters how our genes work and puts our mental health at risk.
+
+[193] (guardian_science_2023_feb_26_does-gene-editing-hold-the-key-to-improving-mental-health_s011 | media_article)
+Just as gene editing is promising new therapies for everything, from heart disease to cancer, there are those who believe tinkering with the epigenome could help us reverse the damage done by trauma – essentially giving us a way to physically edit out the scars of the past.
+
+[194] (guardian_science_2022_mar_13_readers-reply-how-long-could-a-person-possibly-live_s005 | media_article)
+The solutions to a long life, apart from the luck of the genetic draw, may well have more to do with the emotional bonds of community than with pollution.
+
+[195] (guardian_science_2022_mar_13_readers-reply-how-long-could-a-person-possibly-live_s015 | media_article)
+The rate at which your telomeres fray, the accumulation of random errors in individual cells’ DNA, and the depletion of stem cells to replace old cell lines play a part in determining your lifespan.
+
+[196] (guardian_science_2022_mar_13_readers-reply-how-long-could-a-person-possibly-live_s016 | media_article)
+Longevity often runs in families, which suggests that inherited factors are involved.
+
+[197] (guardian_science_2026_sep_07_glp1s-weight-loss-drugs-cravings-non-responders_s057 | media_article)
+Then there is the matter of genetics.
+
+[198] (guardian_science_2026_sep_07_glp1s-weight-loss-drugs-cravings-non-responders_s058 | media_article)
+A recent study highlighted the potential role of a genetic variant that affects receptors in the brain upon which the drugs work.
+
+[199] (guardian_science_2026_sep_07_glp1s-weight-loss-drugs-cravings-non-responders_s059 | media_article)
+“People carrying the genetic variant, we found lose about an extra 0.76kg (1.6 lbs) on average, and people who carry two copies of the variant double that,” said Adam Auton, vice-president of human genetics at the 23andMe Research Institute, and the senior author of the study.
+
+[200] (guardian_science_2022_apr_28_dog-behaviour-has-little-to-do-with-breed-study-finds_s007 | media_article)
+Writing in the journal Science, the US researchers report how they analysed survey responses relating to the physical traits and behaviour of 18,385 pet dogs, almost half of which were purebred, with genetic data analysed for 2,155 of them.
+
+[201] (guardian_science_2022_apr_28_dog-behaviour-has-little-to-do-with-breed-study-finds_s014 | media_article)
+To explore whether genetics explained the associations, the team analysed the behaviour of mutts that had different levels of ancestry from particular breeds.
+
+[202] (guardian_science_2022_apr_28_dog-behaviour-has-little-to-do-with-breed-study-finds_s015 | media_article)
+The results reveal some traits have a stronger genetic component than others.
+
+[203] (guardian_science_2018_feb_16_stress-fathers-behaviour-offspring-altering-sperm-micrornas_s006 | media_article)
+The team say the new experiments, which have not yet been published, revealed that an uptick in stress hormones, known as glucocorticoids, triggers changes to proteins around DNA within cells lining tubules of the epididymis, a duct through which sperm passes on its way from the testes to the vas deferens.
+
+[204] (guardian_science_2018_feb_16_stress-fathers-behaviour-offspring-altering-sperm-micrornas_s010 | media_article)
+“[The vesicles] interact with the sperm and then the sperm carry those differences to the egg at fertilisation,” said Bale, adding that microRNAs in the sperm appear to affect single-stranded genetic material stored in the egg , affecting development and resulting in offspring that are less reactive to stress.
+
+[205] (guardian_science_2018_feb_16_stress-fathers-behaviour-offspring-altering-sperm-micrornas_s011 | media_article)
+While mice genetically modified to lack glucocorticoid receptors in a particular part of the epididymis were not found to have offspring with a dampened stress response, those with the receptors did.
+
+[206] (guardian_science_2021_jun_29_5000-year-old-hunter-gatherer-is-earliest-person-to-die-with-the-plague_s005 | media_article)
+Writing in the journal Cell Reports, Krause-Kyora and colleagues describe how they analysed ancient DNA recovered from the teeth and skull bones of four individuals buried in a prehistoric rubbish tip, or shell midden, at a site in Latvia called Riņņukalns.
+
+[207] (guardian_science_2021_jun_29_5000-year-old-hunter-gatherer-is-earliest-person-to-die-with-the-plague_s007 | media_article)
+The team screened the genetic material for signs of known pathogens, including Y. pestis – the bacterium that causes the plague, revealing one of the men, aged 20 to 30 years old, not only had DNA fragments, but also proteins, indicating he had died with a now-extinct form of the plague in his bloodstream.
+
+[208] (guardian_science_2021_jun_29_5000-year-old-hunter-gatherer-is-earliest-person-to-die-with-the-plague_s010 | media_article)
+The researchers added the strain lacked the gene that allowed plague to be spread by fleas.
+
+[209] (guardian_science_2022_jan_26_uk-government-advisers-call-for-proactive-regulation-around-genomics_s000 | media_article)
+Before your child is born, you have their genome tweaked to boost their stature, build and intelligence.
+
+[210] (guardian_science_2022_jan_26_uk-government-advisers-call-for-proactive-regulation-around-genomics_s001 | media_article)
+When they head to school, the teacher streams them according to their genetic makeup.
+
+[211] (guardian_science_2022_jan_26_uk-government-advisers-call-for-proactive-regulation-around-genomics_s002 | media_article)
+And when working life begins, an employer checks their DNA to ensure they are healthy, agreeable and sufficiently extrovert for the role.
+
+[212] (guardian_science_2023_dec_23_the-10-biggest-science-stories-of-2023-chosen-by-scientists_s042 | media_article)
+But recovering DNA from those old bones has become fruitful.
+
+[213] (guardian_science_2023_dec_23_the-10-biggest-science-stories-of-2023-chosen-by-scientists_s043 | media_article)
+In October, a study led by Sarah Tishkoff at the University of Pennsylvania showed that the small amount of Neanderthal DNA in living Africans today had entered the Homo sapiens lineage as early as 250,000 years ago somewhere in Eurasia, meaning that we had left Africa several times, and way earlier than thought.
+
+[214] (guardian_science_2023_dec_23_the-10-biggest-science-stories-of-2023-chosen-by-scientists_s045 | media_article)
+By doing something that has been paradoxically overlooked in our studies of our African origins: actually looking at the genomes of African people.
+
+[215] (guardian_science_2023_sep_14_breakthrough-prize-winners-2023-science_s006 | media_article)
+Among the winners of the prizes for life sciences are Carl June and Michel Sadelain, who pioneered the development of genetically engineered immune cells designed to recognise and destroy an individual’s cancer.
+
+[216] (guardian_science_2023_sep_14_breakthrough-prize-winners-2023-science_s008 | media_article)
+Sadelain said the idea of giving T-cells an “intelligence boost” by genetically instructing them about which cells to target had first occurred to him as a PhD student, “based on the realisation that vaccines aren’t always efficacious, they’re not always fast enough, and above all in cancer, they’re not strong enough to overcome the cancer.
+
+[217] (guardian_science_2023_sep_14_breakthrough-prize-winners-2023-science_s010 | media_article)
+They are immune cells that are genetically targeted and programmed to perform a task of our choosing,” he said.
+
+[218] (guardian_science_2018_may_05_meet-the-ancestors-two-brothers-lifelike-figures-early-man-adrie-and-alfons-kennis_s015 | media_article)
+Fortunately for them, their career has coincided with huge leaps in DNA testing, allowing them to accurately recreate genetic traits such as hair type and eye colour.
+
+[219] (guardian_science_2018_may_05_meet-the-ancestors-two-brothers-lifelike-figures-early-man-adrie-and-alfons-kennis_s040 | media_article)
+Contrary to previous assumptions, DNA analysis revealed that Cheddar Man had dark skin and wavy hair, and the model was met with some controversy.
+
+[220] (guardian_science_2018_may_05_meet-the-ancestors-two-brothers-lifelike-figures-early-man-adrie-and-alfons-kennis_s042 | media_article)
+At least three other hunter-gatherer skeletons have been found in Europe from around the same time, and DNA tests show they all have that strange combination of dark skin and blue eyes.”
+
+[221] (guardian_science_2022_oct_16_time-for-your-medicine-unlocking-the-power-of-our-body-clocks_s030 | media_article)
+In layperson’s terms: the scientists had isolated a gene that controls the biological rhythms of fruit flies and found that this gene encodes a protein that accumulates within cells at night and degrades during the day.
+
+[222] (guardian_science_2022_oct_16_time-for-your-medicine-unlocking-the-power-of-our-body-clocks_s079 | media_article)
+Ray says your chronotype is affected by your age, gender and genes, and argues that in the future we’ll likely see personalised chronopharmacology based on “the clock phase of the person, rather than just going off the time on the clock on the wall”.
+
+[223] (guardian_science_2026_oct_06_fragrance-biotechnology-endangered-plants-perfume_s004 | media_article)
+With the help of AI, scientists are learning to predict how molecules that have never been made will smell, reconstructing scent-producing genes from flowers believed to be extinct.
+
+[224] (guardian_science_2026_oct_06_fragrance-biotechnology-endangered-plants-perfume_s030 | media_article)
+Christina Agapakis is not a perfumer, but her work reconstructing genes from preserved flowers has produced fragrance compounds that perfumers can use to create new scents.
+
+[225] (guardian_science_2020_jan_07_hans-kornberg-obituary_s010 | media_article)
+For the rest of his career Kornberg continued to study metabolic cycles in laboratory micro-organisms, adopting the techniques of molecular genetics to tease out the interactions of the enzymes that catalyse the various stages.
+
+[226] (guardian_science_2020_jan_07_hans-kornberg-obituary_s027 | media_article)
+He did more than his fair share of scientific public service, chairing the Royal Commission on Environmental Pollution and the Advisory Committee on Genetic Modification and serving as a governor of the Wellcome Trust, among numerous other committee posts and trusteeships.
+
+[227] (guardian_science_2019_sep_06_complex-science-surrounding-genetics-and-homosexuality_s000 | media_article)
+It is not a new finding that variation in complex traits such as human sexual behaviour is caused jointly by effects of environmental factors and many genetic variants with small effects, distributed across the genome (Editorial, 31 August).
+
+[228] (guardian_science_2019_sep_06_complex-science-surrounding-genetics-and-homosexuality_s002 | media_article)
+Work using modern genomic methods in organisms from fruit flies to humans, such as the study referred to in the editorial, strongly confirms it.
+
+[229] (guardian_science_2019_sep_06_complex-science-surrounding-genetics-and-homosexuality_s003 | media_article)
+To say that a trait has a genetic cause does not imply that non-genetic factors are unimportant, nor that it is controlled by just a single gene.
+
+[230] (guardian_science_2024_oct_18_us-startup-charging-couples-to-screen-embryos-for-iq_s000 | media_article)
+A US startup company is offering to help wealthy couples screen their embryos for IQ using controversial technology that raises questions about the ethics of genetic enhancement.
+
+[231] (guardian_science_2024_oct_18_us-startup-charging-couples-to-screen-embryos-for-iq_s001 | media_article)
+The company, Heliospect Genomics, has worked with more than a dozen couples undergoing IVF, according to undercover video footage.
+
+[232] (guardian_science_2024_oct_18_us-startup-charging-couples-to-screen-embryos-for-iq_s002 | media_article)
+The recordings show the company marketing its services at up to $50,000 (£38,000) for clients seeking to test 100 embryos, and claiming to have helped some parents select future children based on genetic predictions of intelligence.
+
+[233] (guardian_science_2026_jan_28_google-deepmind-alphagenome-ai-tool-genetics-disease_s000 | media_article)
+Researchers at Google DeepMind have unveiled their latest artificial intelligence tool and claimed it will help scientists identify the genetic drivers of disease and ultimately pave the way for new treatments.
+
+[234] (guardian_science_2026_jan_28_google-deepmind-alphagenome-ai-tool-genetics-disease_s001 | media_article)
+AlphaGenome predicts how mutations interfere with the way genes are controlled, changing when they are switched on, in which cells of the body, and whether their biological volume controls are set to high or low.
+
+[235] (guardian_science_2026_jan_28_google-deepmind-alphagenome-ai-tool-genetics-disease_s002 | media_article)
+Most common diseases that run in families, including heart disease and autoimmune disorders, as well as mental health problems, have been linked to mutations that affect gene regulation, as have many cancers, but identifying which genetic glitches are to blame is far from straightforward.
+
+[236] (guardian_science_article_2024_jul_20_flow-state-science-creativity-psychology-focus_s031 | media_article)
+Our tendency to get “into the zone” can be influenced by our DNA, with a study comparing identical twins and nonidentical twins suggesting that genetic differences can explain roughly 30% of the variance between individuals.
+
+[237] (guardian_science_article_2024_jul_20_flow-state-science-creativity-psychology-focus_s033 | media_article)
+Exactly which genes are involved, and the underlying neural activity associated with flow, is still a matter of scientific investigation.
+
+[238] (guardian_science_2018_feb_01_permission-given-to-create-britains-first-three-person-babies_s000 | media_article)
+Doctors in Newcastle have been granted permission to create Britain’s first “three-person babies” for two women who are at risk of passing on devastating and incurable genetic diseases to their children.
+
+[239] (guardian_science_2018_feb_01_permission-given-to-create-britains-first-three-person-babies_s001 | media_article)
+The green light from the fertility regulator means that doctors at the Newcastle Fertility Centre will now attempt to make healthy embryos for the women by merging fertilised eggs created through standard IVF with DNA from female donors.
+
+[240] (guardian_science_2018_feb_01_permission-given-to-create-britains-first-three-person-babies_s005 | media_article)
+While doctors at Newcastle Fertility Centre said they could not to talk about the cases, citing patient confidentiality, minutes from the HFEA’s approval committee reveal that the two women carry mutations in a gene that causes a rare condition known as myoclonic epilepsy with ragged red fibres, or Merrf syndrome.
+
+[241] (guardian_science_2026_aug_06_safety-fears-as-scientists-make-first-viruses-designed-by-ai_s003 | media_article)
+Dr Brian Hie, a chemical engineer at Stanford University in California, used genome language models, the genetic equivalent of the large language models behind AI chatbots, to design functioning genomes for bacteriophages.
+
+[242] (guardian_science_2026_aug_06_safety-fears-as-scientists-make-first-viruses-designed-by-ai_s005 | media_article)
+The ability to “rapidly design” genomes and tune them for specific bugs while overcoming resistance could “transform phage therapy” and “expand biotechnological toolkits”, the researchers wrote in the journal Science.
+
+[243] (guardian_science_2026_aug_06_safety-fears-as-scientists-make-first-viruses-designed-by-ai_s006 | media_article)
+But beyond the potential benefits, the scientists said the work raised “important biosafety, biocontainment and biosecurity considerations” and urged others who were designing whole genomes to “consult both safety and security professionals throughout the project”.
+
+[244] (guardian_science_head-quarters_2018_may_04_nature-or-nurture-unravelling-the-roots-of-childhood-behaviour-disorders_s014 | media_article)
+Untangling the roots of behaviour disorders Megan Flom and Prof Kimberly Saudino at the Boston University Twin Project have been exploring genetic and environmental influences that predict callous-unemotional and other behaviour disorders in children.
+
+[245] (guardian_science_head-quarters_2018_may_04_nature-or-nurture-unravelling-the-roots-of-childhood-behaviour-disorders_s016 | media_article)
+No research before has explored the relative contribution that genes and environment make to these disorders.
+
+[246] (guardian_science_head-quarters_2018_may_04_nature-or-nurture-unravelling-the-roots-of-childhood-behaviour-disorders_s019 | media_article)
+Genetic information was collected from cheek swab samples and information on their environment was provided from questionnaires completed by their parents.
+
+[247] (guardian_science_2026_may_14_craig-venter-obituary_s001 | media_article)
+Human beings possess far fewer genes than science had ever realised, he announced.
+
+[248] (guardian_science_2026_may_14_craig-venter-obituary_s003 | media_article)
+Such lack of heritable material showed people are not prisoners of their genes but are shaped primarily by environmental influences, he added.
+
+[249] (guardian_science_2026_may_14_craig-venter-obituary_s004 | media_article)
+“We simply do not have enough genes for this idea of biological determinism to be right,” said Venter, who has died aged 79.
+
+[250] (guardian_science_2019_feb_04_gut-bacteria-mental-health-depression-study_s009 | media_article)
+“We studied whether gut bacteria in general would have a means to talk to the nervous system, by analysing their DNA,” he said.
+
+[251] (guardian_science_2019_feb_04_gut-bacteria-mental-health-depression-study_s017 | media_article)
+In two separate reports, both published in Nature Biotechnology, scientists in China and a UK-Australian collaboration describe how they sequenced the DNA of more than 100 new species of gut microbes.
+
+[252] (guardian_science_2020_dec_18_bryan-sykes-obituary_s000 | media_article)
+The human geneticist Bryan Sykes, who has died aged 73, pushed forward the analysis of inherited conditions such as brittle bone disease and double-jointedness, and was one of the first to extract DNA from ancient bone.
+
+[253] (guardian_science_2020_dec_18_bryan-sykes-obituary_s003 | media_article)
+Sykes was not the only one to realise that the ability to read sequences of DNA code opened up the possibility of tracing human ancestry to our early origins.
+
+[254] (guardian_science_2020_dec_18_bryan-sykes-obituary_s007 | media_article)
+He gave the seven women names and, anticipating people’s desire to know which “tribe” they belonged to, the same year set up the first direct-to-consumer genetic testing company, Oxford Ancestors, as an Oxford University spinout.
+
+[255] (guardian_science_2019_jul_15_anorexia-not-just-a-psychiatric-problem-scientists-find_s002 | media_article)
+Researchers made the discovery after comparing the DNA of nearly 17,000 people with anorexia and more than 55,000 healthy controls.
+
+[256] (guardian_science_2019_jul_15_anorexia-not-just-a-psychiatric-problem-scientists-find_s003 | media_article)
+Those with anorexia submitted their DNA through the Anorexia Nervosa Genetics Initiative or the eating disorders working group of the Psychiatric Genomics Consortium.
+
+[257] (guardian_science_2019_jul_15_anorexia-not-just-a-psychiatric-problem-scientists-find_s004 | media_article)
+The study revealed eight genes that linked anorexia to anxiety, depression and obsessive compulsive disorder, all of which was expected.
+
+[258] (guardian_science_2019_mar_28_scientists-find-genetic-mutation-that-makes-woman-feel-no-pain_s000 | media_article)
+Doctors have identified a new mutation in a woman who is barely able to feel pain or stress after a surgeon who was baffled by her recovery from an operation referred her for genetic testing.
+
+[259] (guardian_science_2019_mar_28_scientists-find-genetic-mutation-that-makes-woman-feel-no-pain_s001 | media_article)
+Jo Cameron, 71, has a mutation in a previously unknown gene which scientists believe must play a major role in pain signalling, mood and memory.
+
+[260] (guardian_science_2019_mar_28_scientists-find-genetic-mutation-that-makes-woman-feel-no-pain_s025 | media_article)
+In a case report published on Thursday in the British Journal of Anaesthesia, the UCL team describe how they delved into Cameron’s DNA to see what makes her so unusual.
+
+[261] (guardian_science_article_2024_jul_11_scientists-uncover-genetic-disorder-that-may-affect-thousands-around-world_s000 | media_article)
+A genetic disorder that causes severe disabilities in children and adults has been discovered by researchers who believe the newly identified condition could affect hundreds of thousands of people around the world.
+
+[262] (guardian_science_article_2024_jul_11_scientists-uncover-genetic-disorder-that-may-affect-thousands-around-world_s001 | media_article)
+Scientists have already diagnosed hundreds of people in the UK, Europe and the US after examining their DNA and spotting mutations in the gene linked to the disorder.
+
+[263] (guardian_science_article_2024_jul_11_scientists-uncover-genetic-disorder-that-may-affect-thousands-around-world_s005 | media_article)
+“It’s not unusual to discover a neurodevelopmental disorder, but it is incredibly unusual to discover one that is this common,” said Nicola Whiffin, an associate professor at the Big Data Institute and Centre for Human Genetics at the University of Oxford.
+
+[264] (guardian_science_2021_oct_17_polygenic-screening-of-embryos-is-here-but-is-it-ethical_s002 | media_article)
+Yet she represents a significant first in assisted reproduction too, for the embryo from which she grew was selected from others based on polygenic screening before implantation, to optimise her health prospects.
+
+[265] (guardian_science_2021_oct_17_polygenic-screening-of-embryos-is-here-but-is-it-ethical_s003 | media_article)
+For both scientific and ethical reasons, this new type of genetic screening is highly controversial.
+
+[266] (guardian_science_2021_oct_17_polygenic-screening-of-embryos-is-here-but-is-it-ethical_s004 | media_article)
+The nonprofit California-based organisation the Center for Genetics and Society (CGS) has called its use here “a considerable reach by the assisted-reproduction industry in the direction of techno-eugenics”.
+
+[267] (guardian_science_2018_apr_26_gene-map-for-depression-sparks-hopes-of-new-generation-of-treatments_s000 | media_article)
+Scientists have raised hopes for more effective treatments for depression, a condition that affects over 300 million people globally, after mapping out the genetic foundations of the mental disorder in unprecedented detail.
+
+[268] (guardian_science_2018_apr_26_gene-map-for-depression-sparks-hopes-of-new-generation-of-treatments_s001 | media_article)
+In the world’s largest investigation into the impact of DNA on the mental disorder, more than 200 researchers identified 44 gene variants that raise the risk of depression.
+
+[269] (guardian_science_2018_apr_26_gene-map-for-depression-sparks-hopes-of-new-generation-of-treatments_s002 | media_article)
+Of those, 30 have never been connected to the condition before.By tripling the number of gene regions linked to depression, scientists now hope to understand more about why the disorder strikes some but not others, even when they have similar life experiences.
+
+[270] (guardian_science_2023_nov_12_digital-twin-personalised-medical-treatment_s003 | media_article)
+Within medicine, this means combining vast amounts of data about the workings of genes, proteins, cells and whole-body systems with patients’ personal data to create virtual models of their organs – and eventually, potentially their entire body.
+
+[271] (guardian_science_2023_nov_12_digital-twin-personalised-medical-treatment_s016 | media_article)
+Artificial intelligence experts at the drug company GSK are working with cancer researchers at King’s College London to build digital replicas of patients’ tumours by using images and genetic and molecular data, as well as growing patients’ cancer cells in 3D and testing how they respond to drugs.
+
+[272] (guardian_science_2018_sep_29_so-is-it-nature-not-nurture-after-all-genetics-robert-plomin-polygenic-testing_s001 | media_article)
+Are we products of our environments or the embodiment of our genes?
+
+[273] (guardian_science_2018_sep_29_so-is-it-nature-not-nurture-after-all-genetics-robert-plomin-polygenic-testing_s009 | media_article)
+As a consequence, a shadow was cast across genetic research into human behaviour, particularly of the kind that centres on differences between population groups.
+
+[274] (guardian_science_2018_sep_29_so-is-it-nature-not-nurture-after-all-genetics-robert-plomin-polygenic-testing_s012 | media_article)
+In his new book, Blueprint: How DNA Makes Us Who We Are, Plomin takes recent genetic research and draws some provocative conclusions, but they are about individuals rather than groups.
+
+[275] (guardian_science_2021_sep_12_kathryn-paige-harden-psychologist-genetics-education-school_s000 | media_article)
+Kathryn Paige Harden argues how far we go in formal education – and the huge knock-on effects that has on our income, employment and health – is in part down to our genes.
+
+[276] (guardian_science_2021_sep_12_kathryn-paige-harden-psychologist-genetics-education-school_s001 | media_article)
+Harden is a professor of psychology at the University of Texas at Austin, where she leads a lab using genetic methods to study the roots of social inequality.
+
+[277] (guardian_science_2021_sep_12_kathryn-paige-harden-psychologist-genetics-education-school_s002 | media_article)
+Her provocative new book is The Genetic Lottery: Why DNA Matters for Social Equality.
+
+[278] (guardian_science_2020_dec_20_the-virus-free-scientific-breakthroughs-of-2020-chosen-by-scientists_s015 | media_article)
+The sheet music here is the basics of genetics.
+
+[279] (guardian_science_2020_dec_20_the-virus-free-scientific-breakthroughs-of-2020-chosen-by-scientists_s016 | media_article)
+Genes are made of DNA, and encode proteins, and all life is made of or by proteins.
+
+[280] (guardian_science_2020_dec_20_the-virus-free-scientific-breakthroughs-of-2020-chosen-by-scientists_s017 | media_article)
+We can read the genetic code easily, and we can translate a gene into the basic protein.
+
+[281] (guardian_science_article_2024_jul_08_autism-could-be-diagnosed-with-stool-sample-microbes-research_s006 | media_article)
+Studies in twins suggest that 60-90% of autism is down to genetics, but other factors contribute, such as older parents, birth complications and exposure to air pollution or particular pesticides in pregnancy.
+
+[282] (guardian_science_article_2024_jul_08_autism-could-be-diagnosed-with-stool-sample-microbes-research_s015 | media_article)
+“While genetic factors play a substantial role in autism, the microbiome could act as a contributing factor by modulating immune responses, neurotransmitter production, and metabolic pathways,” Su said.
+
+[283] (guardian_science_2023_dec_27_gut-microbes-may-play-role-in-social-anxiety-disorder-say-researchers_s005 | media_article)
+Prof John Cryan, a co-author of the research from University College Cork, said that while it was known that genetics, the environment and other factors could also play a role in disorders including SAD, the new work highlighted the importance of our gut flora.
+
+[284] (guardian_science_2023_dec_27_gut-microbes-may-play-role-in-social-anxiety-disorder-say-researchers_s007 | media_article)
+Writing in the Proceedings of the National Academy of Sciences, Cryan and colleagues report how they took faecal samples from six healthy people and six people with SAD, with DNA analyses confirming that the gut microbiome differed considerably between the two groups.
+
+[285] (guardian_science_2025_oct_07_women-carry-a-higher-genetic-risk-of-depression-new-study-says_s000 | media_article)
+Women carry a higher genetic risk of depression, a new study has found.
+
+[286] (guardian_science_2025_oct_07_women-carry-a-higher-genetic-risk-of-depression-new-study-says_s001 | media_article)
+Claiming to be the largest genetic study to date on sex differences in major depression, the research published on Wednesday in Nature Communications has found 16 genetic variants linked to depression in women and eight in men.
+
+[287] (guardian_science_2025_oct_07_women-carry-a-higher-genetic-risk-of-depression-new-study-says_s002 | media_article)
+The study, led by Australia’s QIMR Berghofer Medical Research Institute, showed a large proportion of the variants associated with depression were shared between sexes, but there was a “higher burden of genetic risk in females which could be due to female-specific variants”.
+
+[288] (guardian_science_blog_2018_feb_08_stuttering-stammering-science-misconceptions-girl-interrupted_s021 | media_article)
+The exact cause of stuttering is unknown, but most researchers now classify it as a neurological condition with genetic probabilities.
+
+[289] (guardian_science_blog_2018_feb_08_stuttering-stammering-science-misconceptions-girl-interrupted_s022 | media_article)
+Approximately 60% of those who stutter have a family member who does also, with biological defects sometimes appearing in our genes.
+
+[290] (guardian_science_2020_feb_17_no-10-andrew-sabisky-furore-latest-chapter-long-history-racist-science_s007 | media_article)
+James Watson, who co-discovered the structure of DNA, referenced Lynn’s study during his own foray into the matter.
+
+[291] (guardian_science_2020_feb_17_no-10-andrew-sabisky-furore-latest-chapter-long-history-racist-science_s009 | media_article)
+Watson apologised for his remarks, but later appeared to reassert them when he told a 2019 PBS documentary that differences in IQ scores between blacks and whites were driven by genetics.
+
+[292] (guardian_science_2019_mar_03_huntingtons-disease-new-drug--families_s003 | media_article)
+His father, who had inherited the disease from his mother, found he could no longer concentrate enough to hold down his job as an engineer at Jaguar.
+
+[293] (guardian_science_2019_mar_03_huntingtons-disease-new-drug--families_s009 | media_article)
+He was tested and told: yes, he had the Huntington’s gene.
+
+[294] (guardian_science_2019_mar_03_huntingtons-disease-new-drug--families_s013 | media_article)
+For Matt, and thousands of others who have been told they have inherited this affliction, the future would appear bleak, a prospect of inexor able physical and mental decline.
+
+[295] (guardian_science_shortcuts_2019_sep_05_at-last-the-benefits-of-being-left-handed-are-confirmed_s000 | media_article)
+Being a leftie has a genetic component, is linked to better verbal skills and is associated with a lower risk of Parkinson’s disease, according to a new study published in the journal Brain.
+
+[296] (guardian_science_shortcuts_2019_sep_05_at-last-the-benefits-of-being-left-handed-are-confirmed_s003 | media_article)
+The study is a fascinating one, using thousands of brain scans and hundreds of thousands of sequenced genomes to look for associations between genes, brains and hands.
+
+[297] (guardian_science_shortcuts_2019_sep_05_at-last-the-benefits-of-being-left-handed-are-confirmed_s008 | media_article)
+This implies that the genes do have some influence, but are not the whole story.
+
+[298] (guardian_science_2021_apr_06_medical-tests-promoted-in-media-with-no-mention-of-potential-harm-australian-study-finds_s007 | media_article)
+The premise of the tests is that because cancer cells can shed DNA into the bloodstream, sequencing this DNA can reveal mutations.
+
+[299] (guardian_science_2021_apr_06_medical-tests-promoted-in-media-with-no-mention-of-potential-harm-australian-study-finds_s008 | media_article)
+But mutations can be found from all kinds of DNA, including from white blood cells, viruses and bacteria, and the difficulty with liquid biopsy cancer tests is that they may in fact be finding some of these benign mutations, and not ones related to cancer.
+
+[300] (guardian_science_2022_apr_02_are-you-anxious-introverted-or-just-a-highly-sensitive-person_s041 | media_article)
+By comparing the scores of the people who shared the same genetic blueprint and those who did not, he found that around half the variance between individuals could be explained by their genes.
+

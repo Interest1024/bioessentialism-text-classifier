@@ -1,11 +1,12 @@
-from pathlib import Path
 import sys
-
-from dotenv import load_dotenv
 import numpy as np
 import pandas as pd
-from sentence_transformers import SentenceTransformer
+import matplotlib.pyplot as plt
 import streamlit as st
+from pathlib import Path
+from four_d_classifier import DIMS_ORDER, build_4d_dot_figure, load_eval_metrics
+from dotenv import load_dotenv
+from sentence_transformers import SentenceTransformer
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 if str(PROJECT_ROOT) not in sys.path:
@@ -43,6 +44,10 @@ def get_top_k_examples(df: pd.DataFrame, embs: np.ndarray, embedder, query: str,
     top_idx = np.argsort(sims)[::-1][:k]
     return df.iloc[top_idx]
 
+
+@st.cache_data(show_spinner=False)
+def get_cached_metrics(csv_path: str):
+    return load_eval_metrics(csv_path)
 
 st.title("4D Genetic Essentialism Classifier")
 st.caption(
@@ -96,15 +101,39 @@ with tab_classify:
 
 with tab_bench:
     if METRICS_CSV.exists():
+        df_metrics = load_eval_metrics(METRICS_CSV)
+
         st.subheader("Model Comparison Across 4 Dimensions")
-        st.dataframe(pd.read_csv(METRICS_CSV), use_container_width=True)
+        st.dataframe(df_metrics, use_container_width=True)
+
+        st.subheader("Model Performance Across 4D Dimensions")
+        available_models = list(
+            dict.fromkeys(
+                df_metrics[df_metrics["Dimension"].isin(DIMS_ORDER)]["Model"]
+            )
+        )
+        selected_models = st.multiselect(
+            "Select models to display",
+            options=available_models,
+            default=available_models,
+            key="bench_selected_models",
+        )
+
+        filtered_metrics = df_metrics[df_metrics["Model"].isin(selected_models)]
+        fig = build_4d_dot_figure(filtered_metrics)
+        if fig is not None:
+            st.pyplot(fig, clear_figure=True, use_container_width=True)
+            plt.close(fig)
     else:
-        st.info("Run `run_4d_eval.py` or `03_4d_reimann_comparison.ipynb` to generate `4d_eval_metrics.csv`.")
+        st.info(
+            "No evaluation metrics CSV found yet. Run `run_4d_eval.py` or "
+            "`03_4d_reimann_comparison.ipynb` to generate `4d_eval_metrics.csv`."
+        )
 
     if DISAGREE_CSV.exists():
         st.subheader("Disagreement Rows for Review")
         st.dataframe(pd.read_csv(DISAGREE_CSV), use_container_width=True)
-
+    
 with tab_corpus:
     if not df_gold.empty:
         c1, c2 = st.columns(2)

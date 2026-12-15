@@ -1,14 +1,21 @@
 import json
 import numpy as np
 import pandas as pd
+import math
+import matplotlib.pyplot as plt
+from typing import Any
+from pathlib import Path
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import f1_score, precision_score, recall_score
 from sklearn.model_selection import GroupKFold
 from sklearn.naive_bayes import MultinomialNB
+from scipy.sparse import csr_matrix
 
 DIMS = ["determinism", "specific_aetiology", "naturalness", "homogeneity"]
+DIMS_ORDER = ["determinism", "specific_aetiology", "naturalness", "homogeneity"]
+DIMS_LABELS = ["determinism", "specific aetiology", "naturalness", "homogeneity"]
 
 FOUR_D_SYSTEM_PROMPT = """You are an analytical philosophy and NLP coder operationalizing
 genetic essentialism across four binary dimensions based on Reimann et al. (2025):
@@ -100,7 +107,7 @@ def classify_4d_llm(
         ],
     )
     parsed = json.loads(resp.choices[0].message.content)
-    out = {"rationale": str(parsed.get("rationale", "")).strip()}
+    out: dict[str, Any] = {"rationale": str(parsed.get("rationale", "")).strip()}
     for d in DIMS:
         val = parsed.get(d, 0)
         out[d] = 1 if int(val) == 1 else 0
@@ -125,9 +132,9 @@ def eval_4d_predictions(
             "Dimension": d,
             "Gold_Pos": int(yt.sum()),
             "Pred_Pos": int(yp.sum()),
-            "Precision": round(p, 3),
-            "Recall": round(r, 3),
-            "F1": round(f1, 3),
+            "Precision": round(float(p), 3),
+            "Recall": round(float(r), 3),
+            "F1": round(float(f1), 3),
         })
     rows.append({
         "Model": model_name,
@@ -168,6 +175,7 @@ def classical_4d_group_cv(df: pd.DataFrame, n_splits: int = 5) -> pd.DataFrame:
     all_tables = []
     for model_name, base_clf in get_classical_4d_models().items():
         y_pred = np.zeros_like(y_true)
+        X_csr = csr_matrix(X) if not isinstance(X, csr_matrix) else X
         for tr_idx, va_idx in splits:
             for j in range(len(DIMS)):
                 y_tr = y_true[tr_idx, j]
@@ -175,8 +183,8 @@ def classical_4d_group_cv(df: pd.DataFrame, n_splits: int = 5) -> pd.DataFrame:
                     y_pred[va_idx, j] = int(y_tr[0])
                 else:
                     clf = base_clf.__class__(**base_clf.get_params())
-                    clf.fit(X[tr_idx], y_tr)
-                    y_pred[va_idx, j] = clf.predict(X[va_idx])
+                    clf.fit(X_csr[tr_idx], y_tr)
+                    y_pred[va_idx, j] = clf.predict(X_csr[va_idx])
         pred_df = pd.DataFrame(y_pred, columns=DIMS)
         all_tables.append(
             eval_4d_predictions(df, pred_df, f"{model_name} (GroupCV)")
@@ -230,7 +238,7 @@ def bert_finetune_4d_group_cv(
     groups = df["doc_id"]
     actual_splits = min(n_splits, int(groups.nunique()))
     gkf = GroupKFold(n_splits=actual_splits)
-    splits = list(gkf.split(texts, y_true, groups=groups))
+    splits = list(gkf.split(np.asarray(texts), y_true, groups=groups))
 
     y_pred = np.zeros_like(y_true)
     for tr_idx, va_idx in splits:
@@ -280,3 +288,73 @@ def bert_finetune_4d_group_cv(
 
     pred_df = pd.DataFrame(y_pred, columns=DIMS)
     return eval_4d_predictions(df, pred_df, f"{model_name} Fine-Tuned (GroupCV)")
+
+def load_eval_metrics(metrics_csv_path: str | Path) -> pd.DataFrame:
+    """Load 4D evaluation metrics CSV if present; return empty DataFrame otherwise."""
+    path = Path(metrics_csv_path)
+    if not path.exists():
+        return pd.DataFrame()
+    return pd.read_csv(path)
+
+
+def build_4d_dot_figure(df_metrics: pd.DataFrame):
+    """Build multi-panel Precision / Recall / F1 dot plot across 4D dimensions."""
+    if df_metrics.empty:
+        return None
+
+    df_plot = df_metrics[df_metrics["Dimension"].isin(DIMS_ORDER)].copy()
+    if df_plot.empty:
+        return None
+
+    models = list(dict.fromkeys(df_plot["Model"]))
+    n_models = len(models)
+    ncols = 2
+    nrows = math.ceil(n_models / ncols)
+
+    fig, axes = plt.subplots(
+        nrows, ncols, figsize=(6.2 * ncols, 3.8 * nrows), squeeze=False
+    )
+
+    metric_styles = [
+        ("Precision", "#6e473b", "precision"),
+        ("Recall",    "#e67e22", "recall"),
+        ("F1",        "#e1b12c", "f1"),
+    ]
+
+    for idx, model_name in enumerate(models):
+        ax = axes[idx // ncols][idx % ncols]
+        sub = (
+            df_plot[df_plot["Model"] == model_name]
+            .set_index("Dimension")
+            .reindex(DIMS_ORDER)
+        )
+
+        x = list(range(len(DIMS_ORDER)))
+        for col, color, label in metric_styles:
+            ax.scatter(x, sub[col], color=color, label=label, s=36, zorder=3)
+
+        ax.set_title(model_name, fontsize=10.5, pad=10, color="#333333")
+        ax.set_xticks(x)
+        ax.set_xticklabels(DIMS_LABELS, fontsize=8.5)
+        ax.set_xlim(-0.5, len(DIMS_ORDER) - 0.5)
+        ax.set_ylim(0, 1.02)
+        ax.set_yticks([round(i * 0.1, 1) for i in range(11)])
+        ax.tick_params(axis="y", labelsize=8.5)
+        ax.grid(True, axis="both", linestyle="-", linewidth=0.6, color="#d9d9d9", zorder=0)
+
+        ax.legend(
+            loc="upper center",
+            bbox_to_anchor=(0.5, -0.16),
+            ncol=3,
+            frameon=False,
+            fontsize=8,
+            handletextpad=0.2,
+            columnspacing=1.0,
+        )
+
+    for idx in range(n_models, nrows * ncols):
+        axes[idx // ncols][idx % ncols].axis("off")
+
+    plt.tight_layout()
+    plt.subplots_adjust(hspace=0.45, wspace=0.2)
+    return fig

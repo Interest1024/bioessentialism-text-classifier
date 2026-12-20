@@ -164,7 +164,7 @@ if __name__ == "__main__":
     parquet_path = os.path.join("data", "processed", "corpus_sentences.parquet")
     corpus_df.to_parquet(parquet_path, index=False)
 
-    gold_df = sample_by_doc_group(corpus_df, target_per_source=150, seed=42)
+    gold_df = sample_by_doc_group(corpus_df, target_per_source=1500, seed=42)
     jsonl_path = os.path.join("data", "annotations", "gold_sample.jsonl")
     csv_path = os.path.join("data", "annotations", "4d_gold_sample_to_label.csv")
     txt_path = os.path.join("data", "annotations", "4d_gold_sample_texts.txt")

@@ -15,8 +15,8 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
 
 ```text
 ├── app_002.py                              # Streamlit app for 4D sentence analysis, benchmarks & co-occurrence
-├── four_d_classifier.py                    # Core 4D classifier, classical/BERT/LLM evaluation & metrics
-├── run_4d_eval.py                          # Batch evaluation script for 4D models
+├── four_d_classifier.py                    # 4D genetic essentialism classification module
+├── run_4d_eval.py                          # Concurrent 4D evaluation pipeline with SHA-256 JSONL caching
 ├── fetch_europe_pmc.py                     # Fetch data from Europe PMC
 ├── fetch_guardian.py                       # Fetch data from The Guardian Open Platform
 ├── prepare_dual_corpus.py                  # Dual-source corpus preparation
@@ -40,22 +40,19 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
 2. If you want to use existing annotations (`data/annotations/4d_gold_sample_annotated_draft.csv` and `data/annotations/4d_gold_sample_annotated_draft.jsonl`), **skip this step** and go straight to Step 3.
 
    If you want to annotate yourself, here are the steps from fetching data to annotation:
-   - Run the three commands below to build the corpus (`data/processed/corpus_sentences.parquet`) and generate the `4d_gold_sample_texts.txt`, `4d_gold_sample_to_label.csv`, and `gold_sample.jsonl` sample files in `data/annotations/`:
-
-     ```bash
-     python fetch_europe_pmc.py
-     python fetch_guardian.py
-     python prepare_dual_corpus.py
-     ```
-
-   - Copy `data/annotations/4d_gold_sample_to_label.csv` to `data/annotations/4d_gold_sample_annotated_draft.csv` so you keep the raw sampled file untouched.
-   - Manually edit the 4D label columns (`determinism`, `specific_aetiology`, `naturalness`, `homogeneity`) and `rationale` in `data/annotations/4d_gold_sample_annotated_draft.csv` (integers **`0`** or **`1`** are recommended; if a spreadsheet editor or pandas writes `0.0` or `1.0`, `sync_annotations_to_jsonl.py` normalizes them to `0` or `1`).
-   - Run `sync_annotations_to_jsonl.py` to sync your labels from `data/annotations/4d_gold_sample_annotated_draft.csv` into `data/annotations/4d_gold_sample_annotated_draft.jsonl` so downstream steps run on your annotations:
-
-     ```bash
-     python sync_annotations_to_jsonl.py
-     ```
-3. Run batch 4D evaluation:
+      - Run the three commands below to build the corpus (`data/processed/corpus_sentences.parquet`) and generate the `4d_gold_sample_texts.txt`, `4d_gold_sample_to_label.csv`, and `gold_sample.jsonl` sample files in `data/annotations/`:
+      ```bash
+      python fetch_europe_pmc.py
+      python fetch_guardian.py
+      python prepare_dual_corpus.py
+      ```
+      - Copy `data/annotations/4d_gold_sample_to_label.csv` to `data/annotations/4d_gold_sample_annotated_draft.csv` so you keep the raw sampled file untouched.
+      - Manually edit the 4D label columns (`determinism`, `specific_aetiology`, `naturalness`, `homogeneity`) and `rationale` in `data/annotations/4d_gold_sample_annotated_draft.csv` (integers **`0`** or **`1`** are recommended; if a spreadsheet editor or pandas writes `0.0` or `1.0`, `sync_annotations_to_jsonl.py` normalizes them to `0` or `1`).
+      - Run `sync_annotations_to_jsonl.py` to sync your labels from `data/annotations/4d_gold_sample_annotated_draft.csv` into `data/annotations/4d_gold_sample_annotated_draft.jsonl` so downstream steps run on your annotations:
+      ```bash
+      python sync_annotations_to_jsonl.py
+      ```
+3. Run the Concurrent 4D Evaluation Pipeline:
    ```bash
    python run_4d_eval.py
    ```
@@ -65,14 +62,16 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
    ```
 5. Open and run `03_4d_reimann_comparison.ipynb` to compare classical baselines, BERT fine-tuning, and LLM prompting across the 4D metrics and inspect disagreement cases (`4d_eval_disagreements.csv`). Set `FORCE_RECOMPUTE = True` and `RUN_BERT = True` when you want a full recomputation reflecting updated data or annotations.
 
-## Models & Evaluation Scope
+## Models & Evaluation
 
-* **Classical Baselines**: TF-IDF features evaluated with `MultinomialNB`, `RandomForestClassifier`, and `LogisticRegression` using `GroupKFold` grouped by `doc_id` to prevent cross-sentence leakage from the same source document.
-* **Encoder Fine-Tuning**: Per-dimension binary fine-tuning of `bert-base-uncased` under `GroupKFold` (`doc_id`).
-* **LLM Prompting**: `gpt-4o-mini` in **Zero-Shot** and **Dynamic Few-Shot** (retrieving similar annotated examples via `sentence-transformers/all-MiniLM-L6-v2`) with reason-first JSON outputs.
-* **Metrics**: Per-dimension `Precision`, `Recall`, `F1`, and `MACRO_4D`, alongside disagreement inspection (`4d_eval_disagreements.csv`) and dimension co-occurrence analysis.
+* Classical Baselines: TF-IDF with Multinomial Naive Bayes, Random Forest, and Logistic Regression.
+* Encoder Fine-Tuning: BERT (bert-base-uncased).
+* LLM Prompting: gpt-4o-mini with Zero-Shot and Dynamic Few-Shot (k=3) prompting.
+Classical and BERT models are evaluated using document-level GroupKFold cross-validation. Evaluation metrics include per-dimension Precision, Recall, F1, and MACRO_4D.
 
-## Notes & Current Status
+## Recent Engineering Improvements
 
-* Current gold annotations use a draft working set (`4d_gold_sample_annotated_draft.jsonl`) with sparse positives on certain dimensions; model vs. annotation disagreement rows are saved to `4d_eval_disagreements.csv` for ongoing error analysis and prompt/threshold refinement.
-* Local BERT fine-tuning is computationally heavier on CPU, and intermediate results are cached under `data/processed/4d_eval_cache/`; set `FORCE_RECOMPUTE = True` and `RUN_BERT = True` in `03_4d_reimann_comparison.ipynb` when you need a full rerun that reflects updated data or annotations rather than cached/skipped runs.
+* Concurrent API Requests: Uses ThreadPoolExecutor with 8 workers to accelerate LLM evaluation.
+* Response Caching: Uses a local JSONL cache with SHA-256 keys to avoid redundant API requests across runs.
+* Progress Logging: Reports elapsed time and cache-hit summaries during evaluation.
+* GPU Acceleration for BERT: Uses GPU acceleration when available during BERT fine-tuning.

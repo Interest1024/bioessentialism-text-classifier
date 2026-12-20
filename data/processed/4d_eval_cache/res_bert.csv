@@ -1,0 +1,6 @@
+Model,Dimension,Gold_Pos,Pred_Pos,Precision,Recall,F1
+bert-base-uncased Fine-Tuned (GroupCV),determinism,84,34,0.324,0.131,0.186
+bert-base-uncased Fine-Tuned (GroupCV),specific_aetiology,46,42,0.5,0.457,0.477
+bert-base-uncased Fine-Tuned (GroupCV),naturalness,63,49,0.612,0.476,0.536
+bert-base-uncased Fine-Tuned (GroupCV),homogeneity,51,20,0.25,0.098,0.141
+bert-base-uncased Fine-Tuned (GroupCV),MACRO_4D,244,145,0.421,0.291,0.335

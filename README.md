@@ -14,15 +14,16 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
 ## Repository Layout
 
 ```text
-├── app_002.py                              # Streamlit app for 4D sentence analysis, benchmarks & co-occurrence
-├── four_d_classifier.py                    # 4D genetic essentialism classification module
-├── run_4d_eval.py                          # Concurrent 4D evaluation pipeline with SHA-256 JSONL caching
-├── fetch_europe_pmc.py                     # Fetch data from Europe PMC
-├── fetch_guardian.py                       # Fetch data from The Guardian Open Platform
-├── prepare_dual_corpus.py                  # Dual-source corpus preparation
-├── sync_annotations_to_jsonl.py            # Sync annotations to JSONL format
+├── app_002.py                                      # Read-only Streamlit dashboard for 4D benchmarks, corpus stats & live single-sentence test
+├── four_d_classifier.py                            # 4D genetic essentialism classification module
+├── run_4d_eval.py                                  # Classical ML & LLM evaluation pipeline with long-format metrics upsert
+├── run_bert_eval.py                                # GroupKFold CV evaluation for bert-base-uncased & long-format metrics export
+├── fetch_europe_pmc.py                             # Fetch data from Europe PMC
+├── fetch_guardian.py                               # Fetch data from The Guardian Open Platform
+├── prepare_dual_corpus.py                          # Dual-source corpus preparation
+├── sync_annotations_to_jsonl.py                    # Sync annotations to JSONL format
 ├── notebooks/
-│   └── 03_4d_reimann_comparison.ipynb      # 4D model comparison, co-occurrence & disagreement analysis
+│   └── 03_4d_reimann_comparison.ipynb              # Interactive 4D experiment notebook with toggles (decoupled from long metrics CSV)
 ├── data/
 │   ├── raw/
 │   ├── processed/
@@ -30,8 +31,10 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
 │       ├── 4d_gold_sample_annotated_draft.jsonl
 │       ├── 4d_gold_sample_annotated_draft.csv
 │       ├── 4d_eval_metrics.csv
-│       └── 4d_eval_disagreements.csv
-└── archive/                                # Archived earlier/legacy files
+│       ├── 4d_eval_disagreements.csv
+│       ├── 4d_res_bert.csv
+│       └── 4d_model_metrics_long.csv
+└── archive/                                        # Archived earlier/legacy files
 ```
 
 ## Quick Start
@@ -52,14 +55,23 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
       ```bash
       python sync_annotations_to_jsonl.py
       ```
-3. Run the Concurrent 4D Evaluation Pipeline:
-   ```bash
-   python run_4d_eval.py
-   ```
+
+3. If you want to use existing evaluation results (`data/annotations/4d_model_metrics_long.csv` and `data/annotations/4d_res_bert.csv`), **skip this step** and go straight to Step 4.
+
+   If you want to re-run model evaluations yourself, run the scripts below as needed:
+      - Run `GroupKFold` cross-validation with `bert-base-uncased` (saves `data/annotations/4d_res_bert.csv` and updates `data/annotations/4d_model_metrics_long.csv`):
+      ```bash
+      python run_bert_eval.py
+      ```
+      - Run classical ML (`GroupKFold`) and `gpt-4o-mini` (`Zero-Shot` and `Dynamic Few-Shot`) evaluations (updates `data/annotations/4d_model_metrics_long.csv` and saves evaluation/disagreement CSVs):
+      ```bash
+      python run_4d_eval.py
+      ```
+
 4. Launch the interactive Streamlit interface:
    ```bash
    streamlit run app_002.py
-   ```
+   
 5. Open and run `03_4d_reimann_comparison.ipynb` to compare classical baselines, BERT fine-tuning, and LLM prompting across the 4D metrics and inspect disagreement cases (`4d_eval_disagreements.csv`). Set `FORCE_RECOMPUTE = True` and `RUN_BERT = True` when you want a full recomputation reflecting updated data or annotations.
 
 ## Models & Evaluation

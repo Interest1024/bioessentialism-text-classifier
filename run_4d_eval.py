@@ -1,6 +1,5 @@
 import hashlib
 import json
-import os
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -21,6 +20,14 @@ from four_d_classifier import (
 )
 
 MAX_WORKERS = 8
+LONG_METRICS_COLS = [
+    "model",
+    "dimension",
+    "precision",
+    "recall",
+    "f1",
+    "macro_4d",
+]
 
 
 def log_progress(msg: str, t0: float) -> None:
@@ -28,12 +35,13 @@ def log_progress(msg: str, t0: float) -> None:
     elapsed_min = (time.perf_counter() - t0) / 60.0
     print(f"[{now_str} | +{elapsed_min:.1f}m] {msg}", flush=True)
 
+
 def make_cache_key(
     mode: str,
     model: str,
     text: str,
     examples_df: pd.DataFrame | None = None,
-    ) -> str:
+) -> str:
     ex_payload = []
     if examples_df is not None and not examples_df.empty:
         for r in examples_df.itertuples():
@@ -47,6 +55,7 @@ def make_cache_key(
         sort_keys=True,
     )
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
+
 
 def load_llm_cache(cache_path: Path) -> dict[str, dict]:
     cache: dict[str, dict] = {}
@@ -63,6 +72,7 @@ def load_llm_cache(cache_path: Path) -> dict[str, dict]:
             if key and isinstance(val, dict):
                 cache[key] = val
     return cache
+
 
 def run_llm_mode_concurrent(
     client,
@@ -92,6 +102,11 @@ def run_llm_mode_concurrent(
             cache_hits += 1
         else:
             tasks.append((row_pos, key, text, ex_df))
+
+    log_progress(
+        f"[{mode}] cache hits: {cache_hits}/{total}, pending API calls: {len(tasks)}",
+        t0,
+    )
 
     if not tasks:
         return [r if r is not None else {} for r in results]
@@ -123,6 +138,98 @@ def run_llm_mode_concurrent(
 
     return [r if r is not None else {} for r in results]
 
+
+def _normalize_to_long_metrics(df_eval: pd.DataFrame) -> pd.DataFrame:
+    """Normalize evaluation results into a [model, dimension, precision, recall, f1, macro_4d] long table."""
+    if df_eval.empty:
+        return pd.DataFrame(columns=LONG_METRICS_COLS)
+
+    lower_cols = {c.lower(): c for c in df_eval.columns}
+    model_col = lower_cols.get("model")
+
+    # Case A: already in long format (contains a dimension or dim column).
+    dim_col = lower_cols.get("dimension") or lower_cols.get("dim")
+    if dim_col is not None:
+        macro_col = lower_cols.get("macro_4d") or lower_cols.get("macro_f1")
+        out = pd.DataFrame({
+            "model": df_eval[model_col] if model_col else "unknown",
+            "dimension": df_eval[dim_col].astype(str),
+            "precision": pd.to_numeric(
+                df_eval[lower_cols["precision"]], errors="coerce"
+            )
+            if "precision" in lower_cols
+            else np.nan,
+            "recall": pd.to_numeric(df_eval[lower_cols["recall"]], errors="coerce")
+            if "recall" in lower_cols
+            else np.nan,
+            "f1": pd.to_numeric(df_eval[lower_cols["f1"]], errors="coerce")
+            if "f1" in lower_cols
+            else np.nan,
+            "macro_4d": pd.to_numeric(df_eval[macro_col], errors="coerce")
+            if macro_col
+            else np.nan,
+        })
+        if not macro_col:
+            macro_map = out.groupby("model")["f1"].mean()
+            out["macro_4d"] = out["model"].map(macro_map)
+        for c in ("precision", "recall", "f1", "macro_4d"):
+            out[c] = out[c].round(4)
+        return out[LONG_METRICS_COLS]
+
+    # Case B: wide format with dimension-prefixed/suffixed metric columns (e.g. {dim}_precision / {dim}_recall / {dim}_f1).
+    records: list[dict] = []
+    for _, row in df_eval.iterrows():
+        m_name = str(row[model_col]) if model_col else "unknown"
+        macro_val = np.nan
+        for k in ("macro_4d", "MACRO_4D", "macro_f1"):
+            if k in row and pd.notna(row[k]):
+                macro_val = float(row[k])
+                break
+
+        dim_f1s: list[float] = []
+        row_recs: list[dict] = []
+        for dim in DIMS:
+            p_val = row.get(f"{dim}_precision", row.get(f"precision_{dim}", np.nan))
+            r_val = row.get(f"{dim}_recall", row.get(f"recall_{dim}", np.nan))
+            f_val = row.get(f"{dim}_f1", row.get(f"f1_{dim}", np.nan))
+            if pd.notna(f_val):
+                dim_f1s.append(float(f_val))
+            row_recs.append({
+                "model": m_name,
+                "dimension": dim,
+                "precision": float(p_val) if pd.notna(p_val) else np.nan,
+                "recall": float(r_val) if pd.notna(r_val) else np.nan,
+                "f1": float(f_val) if pd.notna(f_val) else np.nan,
+                "macro_4d": macro_val,
+            })
+
+        computed_macro = float(np.mean(dim_f1s)) if dim_f1s else np.nan
+        for rec in row_recs:
+            if pd.isna(rec["macro_4d"]):
+                rec["macro_4d"] = computed_macro
+            for c in ("precision", "recall", "f1", "macro_4d"):
+                if pd.notna(rec[c]):
+                    rec[c] = round(float(rec[c]), 4)
+            records.append(rec)
+
+    return pd.DataFrame(records, columns=LONG_METRICS_COLS)
+
+
+def upsert_long_metrics(new_long_df: pd.DataFrame, out_csv: Path) -> pd.DataFrame:
+    """Merge and overwrite rows in the long metrics CSV keyed by (model, dimension)."""
+    clean_new = new_long_df[LONG_METRICS_COLS].copy()
+    if out_csv.exists():
+        old_df = pd.read_csv(out_csv)
+        combined = pd.concat([old_df, clean_new], ignore_index=True)
+        combined = combined.drop_duplicates(subset=["model", "dimension"], keep="last")
+    else:
+        combined = clean_new
+
+    out_csv.parent.mkdir(parents=True, exist_ok=True)
+    combined.to_csv(out_csv, index=False)
+    return combined
+
+
 def main() -> None:
     t0 = time.perf_counter()
     PROJECT_ROOT = Path.cwd().parent if Path.cwd().name == "notebooks" else Path.cwd()
@@ -133,6 +240,7 @@ def main() -> None:
     annotations_dir.mkdir(parents=True, exist_ok=True)
     GOLD_PATH = annotations_dir / "4d_gold_sample_annotated_draft.jsonl"
     CACHE_PATH = annotations_dir / "4d_llm_eval_cache.jsonl"
+    LONG_METRICS_PATH = annotations_dir / "4d_model_metrics_long.csv"
 
     df_gold = load_4d_gold_jsonl(str(GOLD_PATH)).reset_index(drop=True)
     print(f"Loaded gold sample: {len(df_gold)} rows | docs: {df_gold['doc_id'].nunique()}")
@@ -140,7 +248,7 @@ def main() -> None:
 
     # 1. Classical ML baseline (GroupKFold by doc_id)
     log_progress("Starting classical ML GroupCV...", t0)
-    res_tfidf = res_classical = classical_4d_group_cv(df_gold, n_splits=5)
+    res_tfidf = classical_4d_group_cv(df_gold, n_splits=5)
     log_progress("Finished classical ML GroupCV.", t0)
 
     # 2. Semantic retriever (all-MiniLM-L6-v2) for Dynamic Few-Shot
@@ -152,7 +260,6 @@ def main() -> None:
     log_progress("Finished encoding embeddings.", t0)
 
     def get_top_k_examples(row_pos: int, k: int = 3) -> pd.DataFrame:
-        # Exclude self when retrieving reference examples on the sample set
         sims = np.dot(emb_matrix, emb_matrix[row_pos])
         sims[row_pos] = -1.0
         top_idx = np.argsort(sims)[::-1][:k]
@@ -202,6 +309,11 @@ def main() -> None:
     print("\n=== 4D Evaluation Comparison ===")
     print(comparison_table.to_string(index=False))
 
+    long_metrics_df = _normalize_to_long_metrics(comparison_table)
+    saved_long_df = upsert_long_metrics(long_metrics_df, LONG_METRICS_PATH)
+    print("\n=== 4D Model Metrics (Long Format) ===")
+    print(saved_long_df.to_string(index=False))
+
     # 4. Inspect rows where Dynamic Few-Shot disagrees with gold annotations
     pred_mat = fs_pred_df[DIMS].to_numpy(dtype=int)
     gold_mat = df_gold[DIMS].to_numpy(dtype=int)
@@ -222,7 +334,7 @@ def main() -> None:
     disagree_df.to_csv(
         annotations_dir / "4d_eval_disagreements.csv", index=False, encoding="utf-8-sig"
     )
-    log_progress("Saved metrics and disagreements CSVs. Pipeline complete.", t0)
+    log_progress("Saved long metrics, comparison metrics, and disagreements CSVs.", t0)
 
 
 if __name__ == "__main__":

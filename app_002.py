@@ -132,25 +132,25 @@ def build_single_model_dot_figure(
         for d in dims_present
     ]
 
-    fig, ax = plt.subplots(figsize=(5.6, 3.2))
+    fig, ax = plt.subplots(figsize=(6.4, 3.4))
 
     # Draw vertical guide lines so metrics for each dimension align cleanly.
     for x in x_positions:
         ax.axvline(x=x, color="#e5e7eb", linewidth=0.8, zorder=1)
 
     ax.scatter(
-        x_positions, prec_vals, label="precision", color="#7c4d3a", s=34, zorder=3
+        x_positions, prec_vals, label="precision", color="#7c4d3a", s=22, zorder=3
     )
     ax.scatter(
-        x_positions, rec_vals, label="recall", color="#e67e22", s=34, zorder=3
+        x_positions, rec_vals, label="recall", color="#e67e22", s=22, zorder=3
     )
     ax.scatter(
-        x_positions, f1_vals, label="f1", color="#d4ac0d", s=34, zorder=3
+        x_positions, f1_vals, label="f1", color="#d4ac0d", s=22, zorder=3
     )
 
     ax.set_title(model_name, fontsize=10.5, pad=8)
     ax.set_xticks(x_positions)
-    ax.set_xticklabels(x_labels, fontsize=8, rotation=15, ha="right")
+    ax.set_xticklabels(x_labels, fontsize=7, rotation=15, ha="right")
     ax.set_ylim(-0.03, 1.05)
     ax.set_yticks([i / 10 for i in range(11)])
     ax.set_yticklabels(

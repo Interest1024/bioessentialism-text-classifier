@@ -46,11 +46,13 @@ If you prefer to clone the repository and run the app on your own machine:
 
 1. **Clone the repository and install dependencies** (Python 3.10+ recommended):
    ```bash
-   git clone [https://github.com/Interest1024/bioessentialism-text-classifier.git](https://github.com/Interest1024/bioessentialism-text-classifier.git)
+   git clone https://github.com/Interest1024/bioessentialism-text-classifier.git
    cd bioessentialism-text-classifier
    pip install -r requirements.txt
    ```
-   Configure environment variables (e.g. OPENAI_API_KEY in a local .env file) if running online LLM classification.
+   Configure environment variables in a local `.env` file as needed:
+      - `OPENAI_API_KEY`: required for online LLM 4D classification.
+      - `GUARDIAN_API_KEY`: required if fetching new articles/sentences via `fetch_guardian.py`.
 
 2. If you want to use existing annotations (`data/annotations/4d_gold_sample_annotated_draft.csv` and `data/annotations/4d_gold_sample_annotated_draft.jsonl`), **skip this step** and go straight to Step 3.
 

@@ -225,10 +225,10 @@ with tab_bench:
             .sort_values("MACRO_4D", ascending=False)
             .reset_index(drop=True)
         )
-        st.dataframe(summary_df, use_container_width=True)
+        st.dataframe(summary_df, width="stretch")
 
         st.subheader("Per-Dimension Metrics (Long Table)")
-        st.dataframe(filtered_metrics, use_container_width=True)
+        st.dataframe(filtered_metrics, width="stretch")
 
         st.subheader("Per-Model Dot Plots Across 4D Dimensions")
         plottable_models = [
@@ -245,12 +245,12 @@ with tab_bench:
                 ]
                 fig = build_single_model_dot_figure(model_sub, model_name)
                 with col:
-                    st.pyplot(fig, clear_figure=True, use_container_width=True)
+                    st.pyplot(fig, clear_figure=True, width="stretch")
                 plt.close(fig)
 
     if DISAGREE_CSV.exists():
         st.subheader("Disagreement Rows for Human Review")
-        st.dataframe(pd.read_csv(DISAGREE_CSV), use_container_width=True)
+        st.dataframe(pd.read_csv(DISAGREE_CSV), width="stretch")
 
 with tab_corpus:
     if not df_gold.empty:
@@ -259,12 +259,12 @@ with tab_corpus:
             st.subheader("Positive Labels by Source Type")
             st.dataframe(
                 df_gold.groupby("source_type")[DIMS].sum(),
-                use_container_width=True,
+                width="stretch",
             )
         with c2:
             st.subheader("4D Co-Occurrence Matrix")
             st.dataframe(
-                df_gold[DIMS].T.dot(df_gold[DIMS]), use_container_width=True
+                df_gold[DIMS].T.dot(df_gold[DIMS]), width="stretch"
             )
     else:
         st.info("`4d_gold_sample_annotated_draft.jsonl` not found.")
@@ -326,5 +326,5 @@ with tab_live:
                 with st.expander("Retrieved Few-Shot Examples"):
                     st.dataframe(
                         examples[["sent_id", "source_type", "text"] + DIMS],
-                        use_container_width=True,
+                        width="stretch",
                     )

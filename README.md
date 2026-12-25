@@ -37,9 +37,21 @@ Each sentence is evaluated independently across four binary dimensions (`0` / `1
 └── archive/                                        # Archived earlier/legacy files
 ```
 
-## Quick Start
+## Live Demo
+The interactive app is deployed on Streamlit Community Cloud and can be accessed here:  
+👉 [https://bioessentialism-demo.streamlit.app](https://bioessentialism-demo.streamlit.app)
 
-1. Install dependencies and configure environment variables (such as `OPENAI_API_KEY` in `.env` if running LLM classification).
+## Quick Start (Run Locally)
+If you prefer to clone the repository and run the app on your own machine:
+
+1. **Clone the repository and install dependencies** (Python 3.10+ recommended):
+   ```bash
+   git clone [https://github.com/Interest1024/bioessentialism-text-classifier.git](https://github.com/Interest1024/bioessentialism-text-classifier.git)
+   cd bioessentialism-text-classifier
+   pip install -r requirements.txt
+   ```
+   Configure environment variables (e.g. OPENAI_API_KEY in a local .env file) if running online LLM classification.
+
 2. If you want to use existing annotations (`data/annotations/4d_gold_sample_annotated_draft.csv` and `data/annotations/4d_gold_sample_annotated_draft.jsonl`), **skip this step** and go straight to Step 3.
 
    If you want to annotate yourself, here are the steps from fetching data to annotation:
@@ -87,3 +99,4 @@ Classical and BERT models are evaluated using document-level GroupKFold cross-va
 * Response Caching: Uses a local JSONL cache with SHA-256 keys to avoid redundant API requests across runs.
 * Progress Logging: Reports elapsed time and cache-hit summaries during evaluation.
 * GPU Acceleration for BERT: Uses GPU acceleration when available during BERT fine-tuning.
+* Cloud Deployment: Deployed an interactive Streamlit Community Cloud demo with streamlined dependencies for easier access and review.
